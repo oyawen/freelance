@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Ruby Chang — Freelance Designer</title>
+<meta name="claude:search" content="Bilingual (中文/English) freelance portfolio of Ruby Chang, a designer offering social video editing, social post design, brand identity, packaging, banners, web design with front-end build, and UI/UX. It shows services, case studies and an inquiry form where clients pick services, describe their project and send it by email. Also known as a freelance design studio site or project inquiry page.">
+<meta name="description" content="Ruby Chang — freelance designer: brand identity, packaging, banners, web design & front-end, UI/UX. Free project consultation." />
+<script>
+(function () {
+  var d = document.documentElement, s = {};
+  try { s.theme = localStorage.getItem("theme"); s.lang = localStorage.getItem("lang"); } catch (e) {}
+  d.dataset.theme = s.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  d.lang = s.lang === "zh" ? "zh-Hant" : "en";
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#f6f3ee;--surface:#fff;--text:#1c1b19;--muted:#6b665e;--line:#e2ddd4;--accent:#e4572e;--radius:14px;--max:1200px;--serif:"Fraunces","Noto Serif TC",serif;--sans:"Noto Sans TC",system-ui,-apple-system,sans-serif}
+:root[data-theme="dark"]{--bg:#141412;--surface:#1e1d1a;--text:#f1ede6;--muted:#a39e94;--line:#2e2c28;--accent:#ff7a50;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141412;--surface:#1e1d1a;--text:#f1ede6;--muted:#a39e94;--line:#2e2c28;--accent:#ff7a50;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background-color .3s,color .3s}
+a{color:inherit;text-decoration:none}
+section{max-width:var(--max);margin:0 auto;padding:96px 24px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,4vw,40px);line-height:1.2}
+.site-header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 24px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--serif);font-weight:600;font-size:20px}.logo span{color:var(--accent)}
+nav{display:flex;gap:28px;font-size:15px}nav a{color:var(--muted);transition:color .2s}nav a:hover{color:var(--text)}
+.site-header nav{margin-left:auto;margin-right:24px}
+.toggles{display:flex;gap:8px}
+.toggle{width:38px;height:38px;border-radius:50%;cursor:pointer;display:grid;place-items:center;font:500 13px var(--sans);color:var(--text);background:transparent;border:1px solid var(--line);transition:border-color .2s,background .2s}
+.toggle:hover{border-color:var(--text)}
+.i-sun{display:none}:root[data-theme="dark"] .i-sun{display:block}:root[data-theme="dark"] .i-moon{display:none}
+.hero{padding-top:120px;padding-bottom:80px}
+.eyebrow{color:var(--muted);font-size:14px;letter-spacing:.08em;margin-bottom:20px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,8vw,96px);line-height:1.1;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.lead{max-width:600px;margin:28px 0 16px;color:var(--muted);font-size:18px;line-height:1.7}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;background:var(--text);color:var(--bg);font-weight:500;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.work-head{position:sticky;top:var(--hh,74px);z-index:9;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;padding:14px 0;margin-bottom:22px;background:var(--bg);border-bottom:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:14px;cursor:pointer;padding:7px 16px;border-radius:999px;background:transparent;color:var(--muted);border:1px solid var(--line);transition:all .2s}
+.filters button:hover{color:var(--text);border-color:var(--text)}
+.filters button[aria-selected="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:28px}
+.card{cursor:pointer}.card.in{animation:fade .4s ease both}
+.empty{color:var(--muted);padding:40px 0}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:var(--radius)}
+.thumb{aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;background:var(--surface);position:relative}
+.thumb img,.thumb .ph{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img,.card:hover .thumb .ph{transform:scale(1.04)}
+.ph{display:grid;place-items:center;font-family:var(--serif);font-size:44px;color:rgba(255,255,255,.92)}
+.card-info{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;gap:12px}
+.card h3{font-size:17px;font-weight:500}.card .cat{color:var(--muted);font-size:13px;white-space:nowrap}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.about{display:grid;grid-template-columns:340px 1fr;gap:64px;align-items:start;border-top:1px solid var(--line)}
+.about-photo{aspect-ratio:3/4;border-radius:var(--radius);background:linear-gradient(135deg,var(--line),var(--surface));display:grid;place-items:center;text-align:center;color:var(--muted)}
+.about p{margin:20px 0;color:var(--muted);font-size:17px;max-width:640px}.about strong{color:var(--text)}
+.skills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.skills li{padding:5px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:14px}
+.contact{text-align:center;border-top:1px solid var(--line)}
+.contact p{color:var(--muted);margin:12px 0 28px}
+.mail{font-family:var(--serif);font-size:clamp(26px,5vw,52px);border-bottom:2px solid var(--accent);transition:color .2s;overflow-wrap:anywhere}
+.mail:hover{color:var(--accent)}
+.socials{display:flex;justify-content:center;gap:28px;margin-top:36px;color:var(--muted)}.socials a:hover{color:var(--text)}
+.site-footer{text-align:center;padding:32px 24px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.modal{margin:auto;border:none;border-radius:var(--radius);width:min(960px,calc(100% - 32px));max-height:calc(100% - 48px);background:var(--surface);color:var(--text);padding:0;overflow:auto}
+.modal::backdrop{background:rgba(10,10,8,.7);backdrop-filter:blur(4px)}
+.modal[open]{animation:fade .3s ease}
+.m-media img{display:block;width:100%;height:auto}
+.m-media .ph{width:100%;aspect-ratio:16/10;font-size:96px}
+.m-media img+img{margin-top:4px}
+.tabgrp{margin-top:4px}
+.tabbar{position:sticky;top:0;z-index:2;display:flex;align-items:flex-start;gap:14px;padding:12px 64px 12px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
+.tabtitle{font-size:13px;color:var(--muted);white-space:nowrap;line-height:32px}
+.tablist{display:flex;flex-wrap:wrap;gap:8px}
+.tabbtn{font:inherit;font-size:13px;cursor:pointer;padding:6px 14px;border-radius:999px;background:transparent;color:var(--muted);border:1px solid var(--line);white-space:nowrap;transition:all .2s}
+.tabbtn:hover{color:var(--text);border-color:var(--text)}
+.tabbtn[aria-selected="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+@media (max-width:760px){.tabtitle{display:none}.tabbar{padding-left:12px}}
+.m-body{padding:32px 72px 32px 36px}
+.m-meta{color:var(--muted);font-size:14px}
+.m-body h3{font-family:var(--serif);font-size:32px;font-weight:600;margin:6px 0 14px}
+.m-body>p:not(.m-meta){color:var(--muted);max-width:680px}
+.m-link{color:var(--accent);white-space:nowrap}
+[hidden]{display:none!important}
+.m-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:24px 0 0;max-width:680px}
+.m-facts:empty,.m-case:empty{display:none}
+.m-facts dt{font-size:12px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.m-facts dd{margin:2px 0 0;font-size:15px}
+.m-case{display:grid;gap:18px;margin-top:26px;max-width:680px;padding-top:22px;border-top:1px solid var(--line)}
+.m-case h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 4px;font-weight:600}
+.m-case p{margin:0;color:var(--text);font-size:15px;line-height:1.7}
+.hero-grid{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
+.hero-photo{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:var(--radius)}
+.about-p{max-width:600px;color:var(--muted);font-size:18px;line-height:1.7;margin:0 0 26px}.about-p strong{color:var(--text)}
+.hero .skills{margin-bottom:28px}
+@media (max-width:760px){.hero-grid{grid-template-columns:1fr;gap:32px}.hero-photo{max-width:240px;order:-1}}
+.stats{display:flex;flex-wrap:wrap;gap:16px 44px;margin:6px 0 26px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:600px}
+.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(32px,4vw,44px);line-height:1;color:var(--accent)}
+.stats span{display:block;margin-top:8px;color:var(--muted);font-size:14px}
+.sec-sub{color:var(--muted);margin:10px 0 28px;max-width:640px}
+#cases{border-top:1px solid var(--line);padding-bottom:24px}
+#work{padding-top:48px}
+.cases{display:block}
+.case-row{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center;padding:28px 0;border-top:1px solid var(--line);cursor:pointer}
+.cases-more{margin-top:8px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.case-row:first-child{border-top:none;padding-top:8px}
+.case-row .thumb{aspect-ratio:4/3}
+.case-row h3{font-size:clamp(18px,2.4vw,24px);font-weight:600;line-height:1.3}.case-row h3 .n{color:var(--accent);margin-right:8px;font-family:var(--serif)}
+.case-row .scope{color:var(--muted);font-size:15px;margin-top:6px}
+.case-row .sum{margin-top:10px;font-size:16px;max-width:680px}
+.case-row:hover h3{color:var(--accent)}.case-row:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:var(--radius)}
+.cap-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:28px}
+.cap-grid li{padding:14px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);font-weight:500}
+#capabilities{border-top:1px solid var(--line)}
+.m-case .n{font-family:var(--serif);color:var(--accent);margin-right:8px}
+@media (max-width:760px){.case-row{grid-template-columns:110px 1fr;gap:16px}.case-row .sum{font-size:14px}.stats{gap:20px 32px}}
+
+.modal.case-modal[open]{display:flex;flex-direction:column}
+.case-modal .m-body{display:contents}
+.case-modal>*,.case-modal .m-body>*{flex:none}
+.case-modal .close{float:none;align-self:flex-end;order:-1;flex:none;margin:12px 12px -56px 0}
+.case-modal .m-meta{order:0;padding:28px 40px 0;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+.case-modal .m-body h3{order:1;padding:0 40px;margin:6px 0 8px;font-size:clamp(28px,4vw,40px)}
+.case-modal #m-desc{order:2;padding:0 40px;font-size:17px;max-width:none}
+.case-modal .m-media{order:3;max-height:62vh;overflow-y:auto;border:1px solid var(--line);margin:22px 40px 0;border-radius:var(--radius);overflow:hidden}
+.case-modal .m-tags{display:none}
+.case-modal .m-media.expanded{max-height:none;overflow:visible}
+.m-media img{cursor:zoom-in}.m-case .fig{grid-column:2;margin:18px 0 0;max-width:100%;min-width:0}.m-case .fig img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius);cursor:zoom-in}.m-case .fig figcaption{font-size:13px;color:var(--muted,#777);margin-top:8px}.m-media video{display:block;width:100%}.case-modal .m-media:has(video){max-height:none;overflow:hidden}.m-media:has(video) .m-more{display:none}.case-modal .m-media.crop:not(.expanded){aspect-ratio:var(--crop);max-height:none;overflow:hidden}
+.m-foot{position:sticky;bottom:0;height:0;z-index:3}
+.m-more{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);font:inherit;font-size:14px;cursor:pointer;padding:8px 18px;border-radius:999px;border:none;background:rgba(0,0,0,.65);color:#fff;white-space:nowrap}
+.m-more:hover{background:rgba(0,0,0,.85)}
+.m-media:not(.tall) .m-more{display:none}
+.case-modal .m-facts{order:5;margin:26px 40px 0;max-width:none;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));padding-bottom:24px;border-bottom:1px solid var(--line)}
+.case-modal .m-facts dt{text-transform:none;letter-spacing:0;font-size:13px}
+.case-modal .m-facts dd{font-weight:600;font-size:16px}
+.case-modal .m-case{order:6;margin:0;padding:12px 40px 44px;max-width:none;border-top:none;gap:0}
+.case-modal .m-case>div{display:grid;grid-template-columns:48px 1fr;column-gap:8px;padding:20px 0}
+.case-modal .m-case h4{grid-column:2;font-size:19px;letter-spacing:0;text-transform:none;color:var(--text);margin:0 0 6px;font-weight:600}
+.case-modal .m-case .n{position:absolute;margin:0;width:48px;font-family:var(--sans);font-weight:400;color:var(--muted);font-size:19px}
+.case-modal .m-case h4{position:relative}
+.case-modal .m-case h4 .n{left:-56px;top:0}
+.case-modal .m-case p{grid-column:2;color:var(--text);max-width:720px;white-space:pre-line}
+.case-modal .m-case .empty-g{color:var(--muted)}
+@media (max-width:760px){.case-modal .m-meta,.case-modal .m-body h3,.case-modal #m-desc{padding-inline:20px}.case-modal .m-media{margin:18px 20px 0}.case-modal .m-facts{margin:22px 20px 0}.case-modal .m-case{padding:8px 20px 36px}}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);margin-left:10px}
+.contact .resume{display:inline-block;margin:18px 18px 0 0}
+.m-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.m-tags li{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line)}
+.close{position:sticky;top:12px;float:right;margin:12px 12px -56px 0;z-index:4;width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;background:rgba(0,0,0,.55);color:#fff;font-size:24px;line-height:1}
+.m-media{position:relative}
+.m-nav{position:sticky;top:0;height:0;z-index:3}
+.m-arrow{position:absolute;top:var(--y,40vh);width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;background:rgba(0,0,0,.55);color:#fff;font-size:28px;line-height:1;display:grid;place-items:center;padding-bottom:4px;transition:background .2s}
+.m-arrow:hover{background:rgba(0,0,0,.8)}
+.m-arrow:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.m-arrow.prev{left:12px}.m-arrow.next{right:12px}
+.m-count{position:absolute;top:14px;left:50%;transform:translateX(-50%);padding:2px 12px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;white-space:nowrap}
+@media (max-width:760px){.m-arrow{width:38px;height:38px;font-size:24px}.m-arrow.prev{left:8px}.m-arrow.next{right:8px}}
+@media (max-width:760px){section{padding:64px 16px}.site-header{padding:14px 16px}nav{gap:18px}.site-header nav{margin-right:14px}.hero{padding-top:72px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:32px}.about-photo{max-width:260px}.m-body{padding:24px 64px 24px 20px}}
+@media (max-width:520px){.site-header nav{display:none}.toggles{margin-left:auto}}
+
+#lightbox{border:none;padding:0;margin:auto;width:min(1120px,92vw);height:min(86vh,900px);max-width:none;max-height:none;background:#17171a;color:#fff;border-radius:16px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.55)}
+#lightbox::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(3px)}
+#lightbox .lb-stage{position:absolute;inset:0;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:60px 20px 20px}
+#lightbox .lb-stage.fit{align-items:center}
+#lightbox img{display:block;max-width:100%;height:auto;border-radius:8px}
+#lightbox .lb-stage.fit img{max-height:100%;width:auto}
+#lightbox .lb-x,#lightbox .lb-a{position:absolute;border:none;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font:inherit}
+#lightbox .lb-x{top:10px;right:12px;width:40px;height:40px;font-size:22px;z-index:3}
+#lightbox .lb-a{top:50%;transform:translateY(-50%);width:42px;height:42px;font-size:18px;z-index:3;background:rgba(0,0,0,.55)}
+#lightbox .lb-x:hover,#lightbox .lb-a:hover{background:rgba(255,255,255,.3)}
+#lightbox .lb-p{left:12px}#lightbox .lb-n{right:12px}
+#lightbox .lb-c{position:absolute;top:20px;left:50%;transform:translateX(-50%);font-size:14px;color:#bbb;z-index:3}
+@media (max-width:760px){#lightbox{width:96vw;height:84vh}#lightbox .lb-stage{padding:56px 8px 8px}#lightbox .lb-a{width:36px;height:36px}}
+
+/* ===== freelance additions ===== */
+.m-case .fig img[src*="social-reel"]{max-width:320px}
+.hdr-cta{display:inline-flex;align-items:center;gap:6px;margin-left:10px;padding:9px 16px;border-radius:999px;background:var(--accent);color:#fff;font-size:14px;font-weight:500;white-space:nowrap;transition:transform .2s}
+.hdr-cta:hover{transform:translateY(-1px)}
+.avail{display:inline-flex;align-items:center;gap:8px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#3fb27f;box-shadow:0 0 0 4px color-mix(in srgb,#3fb27f 22%,transparent)}
+.btn.accent{background:var(--accent);color:#fff}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero-cta .btn.ghost{margin-left:0}
+#services,#process,#faq{border-top:1px solid var(--line)}
+.eyebrow-s{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;font-weight:500}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:8px}
+.svc{display:flex;flex-direction:column;gap:10px;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);transition:border-color .2s,transform .2s}
+.svc:hover{border-color:var(--text);transform:translateY(-2px)}
+.svc .ic{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--bg));color:var(--text)}
+.svc .ic svg{width:34px;height:34px}
+.svc h3{font-size:18px;font-weight:600;line-height:1.35}
+.svc p{color:var(--muted);font-size:15px;margin:0;flex:1}
+.svc .ask{align-self:flex-start;font:inherit;font-size:14px;color:var(--accent);background:none;border:none;padding:0;cursor:pointer}
+.svc .ask:hover{text-decoration:underline}
+/* inquiry */
+#contact{border-top:1px solid var(--line)}
+.inq-head{display:grid;grid-template-columns:1fr 400px;gap:48px;align-items:start;margin-bottom:36px}
+.inq-tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--accent);margin-bottom:14px}
+.inq-tag i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.inq-head h2{font-size:clamp(32px,5vw,52px);line-height:1.15}
+.inq-head h2 em{font-style:normal;color:var(--accent)}
+.inq-head .lead{margin:20px 0 0;font-size:17px}
+.perks{list-style:none;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:6px 22px}
+.perks li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:center;padding:16px 0}
+.perks li+li{border-top:1px solid var(--line)}
+.perks .pi{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--line);color:var(--accent)}
+.perks .pi svg{width:20px;height:20px}
+.perks b{display:block;font-weight:600;font-size:15px}
+.perks span{display:block;color:var(--muted);font-size:13px;line-height:1.5}
+.card-box{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:30px;margin-top:18px}
+.card-box h3{font-size:22px;font-weight:600;display:flex;align-items:center;gap:12px}
+.card-box h3 .no{font:500 12px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-radius:6px;padding:3px 7px}
+.card-box .hint{color:var(--muted);font-size:14px;margin:6px 0 20px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pick label{position:relative;display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;background:var(--bg);transition:border-color .2s,background .2s}
+.pick label:hover{border-color:var(--muted)}
+.pick input{position:absolute;opacity:0;pointer-events:none}
+.pick .ic{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:var(--surface);margin-bottom:4px}
+.pick .ic svg{width:30px;height:30px}
+.pick b{font-size:16px;font-weight:600}
+.pick small{color:var(--muted);font-size:13px;line-height:1.5}
+.pick .ck{position:absolute;top:14px;right:14px;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:transparent;font-size:13px;background:var(--surface)}
+.pick input:checked+.in{}
+.pick label:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+.pick label:has(input:checked) .ck{background:var(--accent);border-color:var(--accent);color:#fff}
+.pick label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;margin-top:22px}
+.fields .full{grid-column:1/-1}
+.f label{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;margin-bottom:8px}
+.f label small{font-weight:400;font-size:12px;color:var(--muted)}
+.f label small.req{color:var(--accent)}
+.f input,.f textarea{width:100%;font:inherit;font-size:15px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:border-color .2s}
+.f textarea{min-height:150px;resize:vertical;line-height:1.6}
+.f input:focus,.f textarea:focus{outline:none;border-color:var(--accent)}
+.f input::placeholder,.f textarea::placeholder{color:color-mix(in srgb,var(--muted) 75%,transparent)}
+.f.err input,.f.err textarea{border-color:#d9443a}
+.f .msg{display:none;color:#d9443a;font-size:13px;margin-top:6px}
+.f.err .msg{display:block}
+.pick-err{display:none;color:#d9443a;font-size:13px;margin-top:12px}
+.pick-err.on{display:block}
+.submit-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.submit-row p{color:var(--muted);font-size:13px;margin:0;max-width:460px}
+.btn-go{display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;border:none;border-radius:12px;background:var(--accent);color:#fff;padding:15px 24px;transition:transform .2s}
+.btn-go:hover{transform:translateY(-2px)}
+.btn-line{font:inherit;font-size:15px;cursor:pointer;border:1px solid var(--line);border-radius:12px;background:transparent;color:var(--text);padding:13px 20px}
+.btn-line:hover{border-color:var(--text)}
+#review{scroll-margin-top:90px}
+.rv dl{display:grid;grid-template-columns:150px 1fr;gap:12px 20px;margin:6px 0 24px}
+.rv dt{color:var(--muted);font-size:14px}
+.rv dd{margin:0;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.rv .acts{display:flex;flex-wrap:wrap;gap:10px}
+.rv .note{color:var(--muted);font-size:13px;margin-top:14px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;background:var(--text);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;transition:all .3s;z-index:50}
+.toast.on{opacity:1;transform:translateX(-50%)}
+/* process + faq */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px;list-style:none}
+.steps li{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.steps .sn{font:500 13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent)}
+.steps b{display:block;font-size:18px;margin:10px 0 6px}
+.steps span{color:var(--muted);font-size:14px;line-height:1.65;display:block}
+.faq{margin-top:24px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:grid;grid-template-columns:44px 1fr 24px;align-items:center;gap:8px;padding:20px 0;cursor:pointer;font-size:17px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .fn{font:500 13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
+.faq summary .pl{font-size:22px;color:var(--muted);transition:transform .25s;text-align:center}
+.faq details[open] summary .pl{transform:rotate(45deg);color:var(--accent)}
+.faq details p{margin:0 0 22px 52px;color:var(--muted);max-width:720px}
+/* footer */
+.ft{max-width:var(--max);margin:0 auto;padding:56px 24px 28px;display:grid;gap:28px}
+.ft-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-end}
+.ft .logo{font-size:28px}
+.ft .tagline{color:var(--muted);margin-top:6px}
+.ft .lc{font-size:12px;letter-spacing:.16em;color:var(--accent);margin-bottom:8px}
+.ft .links a{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:16px;margin:6px 0}
+.ft .links a:hover{color:var(--accent)}
+.ft-bot{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:13px}
+.ft-bot a:hover{color:var(--text)}
+.site-footer{display:none}
+@media (max-width:900px){.inq-head{grid-template-columns:1fr;gap:28px}.steps{grid-template-columns:1fr 1fr}.pick{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.pick{grid-template-columns:1fr 1fr;gap:10px}.pick label{padding:14px}.fields{grid-template-columns:1fr}.card-box{padding:22px 18px}.steps{grid-template-columns:1fr}.rv dl{grid-template-columns:1fr;gap:2px 0}.rv dd{margin-bottom:10px}.faq details p{margin-left:0}.hdr-cta{padding:8px 12px;font-size:13px}.svc-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<a href="#top" class="logo">Ruby Chang<span>.</span></a>
+<nav><a href="#cases" data-i18n="nav.work"></a><a href="#services" data-i18n="nav.services"></a><a href="#process" data-i18n="nav.process"></a></nav>
+<div class="toggles">
+<button id="lang-toggle" class="toggle" aria-label="Switch language"></button>
+<button id="theme-toggle" class="toggle" aria-label="Toggle dark mode">
+<svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+<svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+</button>
+</div>
+<a href="#contact" class="hdr-cta"><span data-i18n="nav.cta"></span><span aria-hidden="true">↗</span></a>
+</header>
+<main id="top">
+<section class="hero">
+<div class="hero-grid"><div>
+<p class="eyebrow avail"><i></i><span data-i18n="hero.eyebrow"></span></p>
+<h1 data-i18n-html="hero.title"></h1>
+<p class="lead" data-i18n="hero.lead"></p>
+<p class="about-p" data-i18n-html="about.body"></p>
+<div class="stats"><div><b>8+</b><span data-i18n="stat.1"></span></div><div><b>7</b><span data-i18n="stat.2"></span></div><div><b>3</b><span data-i18n="stat.3"></span></div></div>
+<ul class="skills" id="skills"></ul>
+<div class="hero-cta"><a href="#contact" class="btn accent" data-i18n="hero.cta"></a><a href="#cases" class="btn ghost" data-i18n="hero.cta2"></a></div>
+</div>
+<img class="hero-photo" src="images/extra0.webp" alt="Ruby Chang" width="720" height="958" />
+</div>
+</section>
+<section id="cases"><h2 data-i18n="cases.title"></h2><p class="sec-sub" data-i18n="cases.sub"></p><div class="grid cases" id="cases-grid"></div><div class="cases-more"><a href="#work" class="btn" data-i18n="cases.more"></a></div></section>
+<section id="work" class="work">
+<div class="work-head"><h2 data-i18n="work.title"></h2><div class="filters" role="tablist"></div></div>
+<div class="grid" id="grid"></div>
+</section>
+<section id="services"><p class="eyebrow-s">Services</p><h2 data-i18n="svc.title"></h2><p class="sec-sub" data-i18n="svc.sub"></p><div class="svc-grid" id="svc-grid"></div></section>
+<section id="contact">
+<div class="inq-head">
+<div><p class="inq-tag"><i></i><span data-i18n="inq.tag"></span></p><h2 data-i18n-html="inq.title"></h2><p class="lead" data-i18n="inq.lead"></p></div>
+<ul class="perks" id="perks"></ul>
+</div>
+<form id="inq" novalidate>
+<div class="card-box">
+<h3 data-i18n="inq.pick.title"></h3>
+<p class="hint" data-i18n="inq.pick.hint"></p>
+<div class="pick" id="pick"></div>
+<p class="pick-err" id="pick-err" data-i18n="inq.pick.err"></p>
+</div>
+<div class="card-box">
+<h3><span class="no">01</span><span data-i18n="inq.s1"></span></h3>
+<div class="fields">
+<div class="f full"><label for="f-need"><span data-i18n="f.need"></span><small class="req" data-i18n="f.req"></small></label><textarea id="f-need" name="need" required data-i18n-ph="ph.need"></textarea><p class="msg" data-i18n="f.err"></p></div>
+<div class="f"><label for="f-budget"><span data-i18n="f.budget"></span><small class="req" data-i18n="f.req"></small></label><input id="f-budget" name="budget" required data-i18n-ph="ph.budget"><p class="msg" data-i18n="f.err"></p></div>
+<div class="f"><label for="f-time"><span data-i18n="f.time"></span><small class="req" data-i18n="f.req"></small></label><input id="f-time" name="time" required data-i18n-ph="ph.time"><p class="msg" data-i18n="f.err"></p></div>
+<div class="f full"><label for="f-ref"><span data-i18n="f.ref"></span><small data-i18n="f.opt"></small></label><input id="f-ref" name="ref" data-i18n-ph="ph.ref"></div>
+</div>
+</div>
+<div class="card-box">
+<h3><span class="no">02</span><span data-i18n="inq.s2"></span></h3>
+<div class="fields">
+<div class="f"><label for="f-name"><span data-i18n="f.name"></span><small class="req" data-i18n="f.req"></small></label><input id="f-name" name="name" required autocomplete="name" data-i18n-ph="ph.name"><p class="msg" data-i18n="f.err"></p></div>
+<div class="f"><label for="f-co"><span data-i18n="f.co"></span><small data-i18n="f.opt"></small></label><input id="f-co" name="company" autocomplete="organization" data-i18n-ph="ph.co"></div>
+<div class="f"><label for="f-mail"><span data-i18n="f.mail"></span><small class="req" data-i18n="f.req"></small></label><input id="f-mail" name="email" type="email" required autocomplete="email" placeholder="you@example.com"><p class="msg" data-i18n="f.errmail"></p></div>
+<div class="f"><label for="f-tel"><span data-i18n="f.tel"></span><small data-i18n="f.opt"></small></label><input id="f-tel" name="phone" type="tel" autocomplete="tel" data-i18n-ph="ph.tel"></div>
+<div class="f full"><label for="f-line"><span data-i18n="f.line"></span><small data-i18n="f.opt"></small></label><input id="f-line" name="line" data-i18n-ph="ph.line"></div>
+</div>
+</div>
+<div class="card-box submit-row">
+<p data-i18n="inq.privacy"></p>
+<button type="submit" class="btn-go"><span data-i18n="inq.next"></span><span aria-hidden="true">→</span></button>
+</div>
+</form>
+<div class="card-box rv" id="review" hidden>
+<h3><span class="no">03</span><span data-i18n="rv.title"></span></h3>
+<p class="hint" data-i18n="rv.hint"></p>
+<dl id="rv-list"></dl>
+<div class="acts"><a class="btn-go" id="rv-send" href="#"><span data-i18n="rv.send"></span><span aria-hidden="true">↗</span></a><button type="button" class="btn-line" id="rv-copy" data-i18n="rv.copy"></button><button type="button" class="btn-line" id="rv-edit" data-i18n="rv.edit"></button></div>
+<p class="note" data-i18n="rv.note"></p>
+</div>
+</section>
+<section id="process"><p class="eyebrow-s">Working together</p><h2 data-i18n="pr.title"></h2><ol class="steps" id="steps"></ol></section>
+<section id="faq"><p class="eyebrow-s">Before we start</p><h2 data-i18n="faq.title"></h2><p class="sec-sub" data-i18n="faq.sub"></p><div class="faq" id="faq-list"></div></section>
+</main>
+<footer style="border-top:1px solid var(--line)"><div class="ft">
+<div class="ft-top"><div><a href="#top" class="logo">Ruby Chang<span>.</span></a><p class="tagline" data-i18n="ft.tag"></p></div>
+<div class="links"><p class="lc">LET'S CONNECT</p><a href="mailto:a08r60@gmail.com">a08r60@gmail.com ↗</a><a href="https://www.linkedin.com/in/ruby-chang-96668bb0/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+<div class="ft-bot"><span>© <span id="year"></span> Ruby Chang</span><a href="#top" data-i18n="ft.top"></a></div>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="modal" class="modal" aria-labelledby="m-title">
+<button class="close" data-i18n-label="close">×</button>
+<div class="m-body"><p class="m-meta" id="m-meta"></p><h3 id="m-title"></h3><p id="m-desc"></p><ul class="m-tags" id="m-tags"></ul><dl class="m-facts" id="m-facts"></dl><div class="m-case" id="m-case"></div></div>
+<div class="m-media" id="m-media"></div>
+</dialog>
+<dialog id="lightbox" aria-label="Image viewer"><div class="lb-c" id="lb-c"></div><button type="button" class="lb-x" id="lb-x" aria-label="Close">✕</button><button type="button" class="lb-a lb-p" id="lb-p" aria-label="Previous">❮</button><button type="button" class="lb-a lb-n" id="lb-n" aria-label="Next">❯</button><div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div></dialog>
+<script>
+// 履歷 PDF 按鈕（首頁最上方）：英文介面 → 英文版；中文介面 → 中文版
+const RESUMES = {
+  en: { url: "resume/Ruby-Chang-Resume-EN.pdf", name: "Ruby-Chang-Resume-EN.pdf", label: "Download résumé ↓" },
+  zh: { url: "resume/Ruby-Chang-Resume-ZH.pdf", name: "Ruby-Chang-Resume-ZH.pdf", label: "下載履歷 ↓" }
+};
+// Case Study 還沒填內容的段落：true＝顯示段落標題與說明（版型預覽）；false＝隱藏
+const SHOW_EMPTY_SECTIONS = true;
+const IMG = [
+  "images/00.webp",
+  "",
+  "",
+  "",
+  "images/04.webp",
+  "images/05.webp",
+  "images/06.webp",
+  "images/07.webp",
+  "images/08.webp",
+  "images/09.webp",
+  "images/10.webp",
+  "images/11.webp",
+  "images/12.webp",
+  "images/13.webp",
+  "",
+  "images/15.webp",
+  "images/16.webp",
+  "images/17.webp",
+  "images/18.webp",
+  "images/19.webp",
+  "images/20.webp",
+  "images/21.webp",
+  "images/22.webp",
+  "images/23.webp",
+  "images/24.webp",
+  "images/25.webp",
+  "images/26.webp",
+  "images/27.webp",
+  "images/28.webp",
+  "images/29.webp",
+  "images/30.webp",
+  "images/31.webp",
+  "",
+  "images/33.webp",
+  "images/34.webp",
+  "images/35.webp",
+  "images/36.webp",
+  "",
+  "",
+  "",
+  "images/40.webp",
+  "images/41.webp",
+  "",
+  "",
+  "",
+  "images/45.webp",
+  "images/46.webp",
+  "images/47.webp",
+  "images/48.webp",
+  "images/49.webp",
+  "",
+  "",
+  "",
+  "",
+  "images/54.webp",
+  "",
+  "images/56.webp",
+  "",
+  "images/58.webp",
+  "",
+  "",
+  "images/61.webp",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "images/67.webp",
+  "images/68.webp",
+  "images/69.webp",
+  "images/70.webp",
+  "images/71.webp",
+  "images/72.webp",
+  "",
+  "images/74.webp",
+  "images/75.webp",
+  "images/76.webp",
+  "images/77.webp",
+  "images/78.webp",
+  "images/79.webp",
+  "images/80.webp",
+  "images/81.webp",
+  "images/82.webp",
+  "images/83.webp",
+  "images/84.webp",
+  "images/85.webp",
+  "images/86.webp",
+  "images/87.webp",
+  "images/88.webp",
+  "images/89.webp",
+  "images/90.webp",
+  "images/91.webp"
+];
+const CATEGORIES = [
+  { key: "all", zh: "All", en: "All" },
+  { key: "social", zh: "社群經營", en: "Social Media" },
+  { key: "brand", zh: "品牌識別", en: "Branding" },
+  { key: "product", zh: "商品設計", en: "Product" },
+  { key: "banner", zh: "Banner", en: "Banner" },
+  { key: "uiux", zh: "UI/UX 與網站設計", en: "UI/UX & Web Design" },
+];
+const TEXT = {
+  zh: {
+    "nav.work": "作品", "nav.more": "更多作品", "nav.services": "服務", "nav.process": "合作流程", "nav.contact": "聯繫我", "nav.cta": "免費諮詢", "lang.switch": "EN",
+    "hero.eyebrow": "接案中 · 品牌 / 網站 / 產品設計",
+    "hero.title": "從品牌到網站，<br />把想法<em>做到上線</em>。",
+    "hero.lead": "我是 Ruby Chang，有 8 年以上設計經驗的產品設計師。品牌識別、主視覺、UI/UX 到前端切版都能一手完成，少一次交接，多一分安心。",
+    "stat.1": "年設計經驗", "stat.2": "年跨國科技公司經驗", "stat.3": "年團隊領導經驗",
+    "cases.more": "看更多作品 ↓", "cases.title": "精選案例", "cases.sub": "從需求釐清、設計決策到工程落地，看我怎麼把一個專案做完整。",
+    "more.title": "更多作品",
+    "hero.cta": "免費諮詢 →", "hero.cta2": "先看作品 ↓", "work.title": "更多作品", "work.empty": "這個分類還沒有作品。",
+    "about.title": "關於我",
+    "about.body": "我在設計與工程之間搭橋：能把品牌和視覺做得好看，也能把網站和介面<strong>實際做出來</strong>。你只要說清楚想要什麼，剩下的我陪你一步步完成。",
+    "about.skills": ["社群剪片", "圖文編輯", "品牌識別", "Logo 設計", "包裝設計", "主視覺 / Banner", "網站設計", "前端切版", "UI / UX", "設計系統", "Figma", "HTML / CSS / JS"],
+    "svc.title": "我可以幫你做什麼", "svc.sub": "可以只做其中一項，也可以從品牌一路做到網站上線。",
+    "svc.ask": "詢問這項 →",
+    "inq.tag": "免費諮詢 · 24 小時內回覆",
+    "inq.title": "先聊聊你的想法，<br /><em>再決定怎麼做。</em>",
+    "inq.lead": "品牌、網站、App 或系統，從一個想法開始就好。不需要準備技術規格，我們一起確認內容、預算與方向。",
+    "inq.pick.title": "選擇需要的服務", "inq.pick.hint": "至少選一項，可以複選；還不確定就選「其他需求」。", "inq.pick.err": "請至少選擇一項服務。",
+    "inq.s1": "告訴我你的需求", "inq.s2": "聯絡方式",
+    "f.req": "必填", "f.opt": "選填", "f.err": "這一欄需要填寫。", "f.errmail": "請填寫正確的 Email。",
+    "f.need": "想做的內容與需求", "f.budget": "預計預算", "f.time": "希望完成時間", "f.ref": "參考網址或喜歡的風格",
+    "f.name": "你的稱呼", "f.co": "公司 / 品牌", "f.mail": "聯絡信箱", "f.tel": "電話", "f.line": "LINE 或其他聯絡方式",
+    "ph.need": "說說主要用途和希望有的功能，也可以附上已經準備好的文字、圖片或設計稿。還不確定的部分，我們可以一起討論。",
+    "ph.budget": "例如：30,000 元，或尚未確定", "ph.time": "例如：2 個月內、指定日期，或尚未確定", "ph.ref": "貼上網址，或描述喜歡的感覺",
+    "ph.name": "怎麼稱呼你", "ph.co": "個人委託可不填", "ph.tel": "方便聯絡的電話", "ph.line": "例如：LINE ID",
+    "inq.privacy": "資料只用於這次專案諮詢。下一步會先讓你確認內容，再用 Email 寄給我。",
+    "inq.next": "下一步：確認諮詢內容",
+    "rv.title": "確認諮詢內容", "rv.hint": "確認沒問題後，按「用 Email 寄出」會開啟你的郵件程式，內容已經幫你填好。",
+    "rv.send": "用 Email 寄出", "rv.copy": "複製內容", "rv.edit": "返回修改", "rv.copied": "已複製，可以貼到 Email 或訊息給我",
+    "rv.note": "如果郵件程式沒有開啟，請按「複製內容」，再寄到 a08r60@gmail.com。",
+    "rv.subject": "專案諮詢", "rv.services": "需要的服務",
+    "pr.title": "從諮詢到合作", "faq.title": "常見問題", "faq.sub": "合作前，先了解這些事。",
+    "ft.tag": "把想法做成看得見的作品。", "ft.top": "回到頂部 ↑",
+    close: "關閉",
+  },
+  en: {
+    "nav.work": "Work", "nav.more": "More Work", "nav.services": "Services", "nav.process": "Process", "nav.contact": "Contact", "nav.cta": "Free consult", "lang.switch": "中",
+    "hero.eyebrow": "AVAILABLE FOR FREELANCE · BRAND / WEB / PRODUCT",
+    "hero.title": "From brand to website,<br />I take ideas <em>all the way live</em>.",
+    "hero.lead": "I'm Ruby Chang, a product designer with 8+ years of experience. Brand identity, key visuals, UI/UX and front-end build, all in one pair of hands: fewer hand-offs, more peace of mind.",
+    "stat.1": "Years in Design", "stat.2": "Years in Global Tech", "stat.3": "Years in Leadership",
+    "cases.more": "View more work ↓", "cases.title": "Selected Case Studies", "cases.sub": "From clarifying requirements to design decisions and engineering delivery: how I see a project through.",
+    "hero.cta": "Free consultation →", "hero.cta2": "See my work ↓", "work.title": "More Work", "work.empty": "No projects in this category yet.",
+    "about.title": "About",
+    "about.body": "I bridge design and engineering: I can make a brand look right, and I can <strong>actually build</strong> the website or interface. Tell me what you need, and I'll get you there step by step.",
+    "about.skills": ["Social Video", "Post Design", "Brand Identity", "Logo", "Packaging", "Key Visual / Banner", "Web Design", "Front-end", "UI / UX", "Design Systems", "Figma", "HTML / CSS / JS"],
+    "svc.title": "What I can do for you", "svc.sub": "Pick one service, or go all the way from brand to a live website.",
+    "svc.ask": "Ask about this →",
+    "inq.tag": "Free consultation · Reply within 24 hours",
+    "inq.title": "Let's talk about your idea,<br /><em>then decide how to build it.</em>",
+    "inq.lead": "A brand, a website, an app or a system: an idea is enough to start. No technical spec needed. We'll settle the content, budget and direction together.",
+    "inq.pick.title": "Choose the services you need", "inq.pick.hint": "Pick at least one; multiple is fine. Not sure yet? Choose “Something else”.", "inq.pick.err": "Please choose at least one service.",
+    "inq.s1": "Tell me about your project", "inq.s2": "How to reach you",
+    "f.req": "Required", "f.opt": "Optional", "f.err": "This field is required.", "f.errmail": "Please enter a valid email.",
+    "f.need": "What you'd like to make", "f.budget": "Estimated budget", "f.time": "Ideal timeline", "f.ref": "Reference links or styles you like",
+    "f.name": "Your name", "f.co": "Company / brand", "f.mail": "Email", "f.tel": "Phone", "f.line": "LINE or other contact",
+    "ph.need": "Describe what it's for and the features you'd like. You can mention any copy, images or designs you already have. Anything you're unsure about, we can work out together.",
+    "ph.budget": "e.g. NT$30,000, or not sure yet", "ph.time": "e.g. within 2 months, a set date, or not sure yet", "ph.ref": "Paste links, or describe the feel you like",
+    "ph.name": "What should I call you?", "ph.co": "Leave blank if personal", "ph.tel": "A number I can reach you on", "ph.line": "e.g. LINE ID",
+    "inq.privacy": "Your details are only used for this inquiry. Next, you'll review everything before sending it to me by email.",
+    "inq.next": "Next: review your inquiry",
+    "rv.title": "Review your inquiry", "rv.hint": "If it all looks right, “Send by email” opens your mail app with everything filled in.",
+    "rv.send": "Send by email", "rv.copy": "Copy text", "rv.edit": "Edit", "rv.copied": "Copied: paste it into an email or message to me",
+    "rv.note": "If your mail app doesn't open, use “Copy text” and send it to a08r60@gmail.com.",
+    "rv.subject": "Project inquiry", "rv.services": "Services",
+    "pr.title": "From inquiry to collaboration", "faq.title": "FAQ", "faq.sub": "A few things to know before we start.",
+    "ft.tag": "Turning ideas into work you can see.", "ft.top": "Back to top ↑",
+    close: "Close",
+  },
+};
+const WORKS = [
+  { category: "social", featured: 0.5, slug: "social-media", hideSecs: ["exploration", "build"], cropFirst: "1600 / 1200",
+    ctitle: { zh: "自媒體經營 — 社群剪片與圖文編輯", en: "Social Media — Short Video & Post Design" },
+    sub: { zh: "社群剪片・圖文編輯・品牌合作", en: "Short Video · Post Design · Brand Collaboration" },
+    tagline: { zh: "從企劃、剪輯到圖文排版一手包辦，不限題材，幫各種帳號做出讓人停下來的內容。", en: "Planning, editing and post layout in one pair of hands: content that makes people stop scrolling, for any kind of account." },
+    summary: { zh: "以系列化 Reels 與圖文識別經營 Instagram，單支 Reels 最高 137 萬次觀看、近 30 天 4.7 萬次瀏覽，並承接品牌合作。", en: "Instagram content built on series-style Reels and a recognisable post identity: one reel at 1.37M views, 47K views in 30 days, plus brand collaborations." },
+    role: { zh: "帳號經營者", en: "Account owner" }, platform: { zh: "Instagram（Reels・貼文・限時動態）", en: "Instagram (Reels · Posts · Stories)" }, scope: { zh: "內容企劃 · 短影音剪輯 · 封面字卡 · 圖文排版", en: "Content planning · Video editing · Cover titles · Post layout" },
+    case: {
+      overview: { zh: "我自己經營 Instagram 帳號，從內容企劃、剪輯、封面字卡到圖文排版都一手完成，並用實際數據驗證什麼內容有效。\n1. 社群剪片：以 Reels 為主，把日常素材剪成有節奏、有梗的短影音，搭配系列化封面與字幕，累積 279 則貼文，也承接品牌合作（LOVON 成長階梯凳團購）。\n2. 圖文編輯：另一個圖文帳號（@rubysavelight）以「Save Money, Save Light」為主軸，建立插畫角色與固定版型的圖文系列。\n這套做法不限題材，品牌、店家、個人或知識型帳號都能套用。", en: "I run Instagram accounts myself, handling content planning, editing, cover titles and post layout end to end, and I use real numbers to see what works.\n1. Short video: mainly Reels, turning everyday footage into well-paced, hook-led clips with series covers and subtitles, now at 279 posts, with brand collaborations such as a LOVON learning-tower group buy.\n2. Post design: a second, post-led account (@rubysavelight) built around the line \"Save Money, Save Light\", with a recurring illustrated character and a fixed layout for every post series.\nThe approach is not tied to a topic: it works for brands, shops, individuals and knowledge accounts alike." },
+      challenge: { zh: "社群上內容太多，滑動中的觀眾只給幾秒鐘。影片要在開頭和封面就讓人停下來，帳號格狀頁要一眼認得出是誰；品牌合作則要在自然的內容裡，把產品資訊說清楚。", en: "Feeds are crowded, and people scrolling give a post only a few seconds. A video has to stop them with its opening and cover, the profile grid has to be recognisable at a glance, and brand collaborations have to explain the product while still feeling natural." },
+      goals: { zh: "1. 讓觀眾在封面和前幾秒就想看下去。\n2. 建立系列感，讓格狀頁看起來是同一個帳號、同一種風格。\n3. 品牌合作內容保有真實感，同時清楚傳達產品重點。\n4. 為圖文帳號建立好認的視覺識別。", en: "1. Make people want to keep watching from the cover and the first seconds.\n2. Build a sense of series, so the profile grid reads as one account with one style.\n3. Keep brand content authentic while getting the product's key points across.\n4. Give the post account a recognisable visual identity." },
+      decisions: { zh: "1. 系列化封面：手寫感大標題＋小標籤（生活系列、出遊系列、上學日誌連載），版面位置固定，格狀頁整齊一致。\n2. 一句話標題先講梗：如「睡覺要先昭告天下」「誰在跟你用食物剪刀」，用生活裡的小情境勾起好奇。\n3. 連載企劃：「上學日誌連載」把同一主題拆成多集，讓觀眾期待下一集。\n4. 圖文帳號的識別：固定的插畫角色、「Save Money, Save Light」標語與帳號署名列，每張圖文都認得出來；輪播第一張就說清楚能得到什麼，例如「一週一次買菜計畫・家庭省錢小技巧」。", en: "1. Series covers: a large hand-lettered title plus a small series tag (Life, Outings, School Diary), always in the same place, so the profile grid stays tidy.\n2. One-line hooks: titles like \"Bedtime must be announced to the world\" or \"Who's sharing your food scissors?\" use small everyday moments to spark curiosity.\n3. Serialised content: the \"School Diary\" series splits one theme into episodes, so viewers look forward to the next one.\n4. An identity for the post account: a recurring illustrated character, the \"Save Money, Save Light\" line and an account sign-off on every post, with the first carousel slide stating the takeaway, e.g. \"Grocery shopping once a week: family saving tips\"." },
+      impact: { zh: "1. 單支 Reels「沖天炮篇」累積 137 萬次觀看。\n2. 帳號近 30 天累積 4.7 萬次瀏覽。\n3. 承接 LOVON 成長階梯凳品牌合作，合作影片 2,706 次觀看，並開團銷售。", en: "1. One reel, the \"Rocket\" episode, reached 1.37 million views.\n2. The account had 47,000 views over the last 30 days.\n3. A brand collaboration with LOVON (learning tower): the collab reel reached 2,706 views and led to a group-buy sale." }
+    },
+    figs: { impact: [{ src: "images/social-reel.webp", cap: { zh: "「上學日誌連載・沖天炮篇」，137 萬次觀看", en: "\"School Diary: Rocket episode\", 1.37M views" } }] },
+    cover: "images/social-cover.webp", images: ["images/social-cover.webp", "images/social-family.webp", "images/social-savelight.webp"], color: "#131316",
+    title: { zh: "社群剪片與圖文編輯", en: "Social Video & Post Design" }, client: { zh: "", en: "" },
+    desc: { zh: "從企劃、剪輯到圖文設計一手完成的 Instagram 內容，不限題材。", en: "Instagram content from planning and editing to post design, for any topic." },
+    tags: { zh: ["社群剪片", "圖文編輯", "Reels", "品牌合作"], en: ["Short Video", "Post Design", "Reels", "Brand Collab"] } },
+  { category: "brand", cover: IMG[0], images: [IMG[0]], color: "#ffffff", fit: "contain", modalBg: "#ffffff",
+    title: { zh: "asunn 品牌識別設計", en: "asunn Brand Identity Design" }, client: { zh: "asunn", en: "asunn" },
+    desc: { zh: "薑黃萃取物膠囊品牌 asunn 的小寫字標。粗細筆畫形成強烈對比，字母之間以細緻的連筆銜接，帶出輕盈、安靜的氣質。",
+            en: "A lowercase wordmark for asunn, a turmeric extract supplement brand. Sharp thick–thin contrast and fine joins between letters keep it light and quiet." },
+    tags: { zh: ["Logo", "字標"], en: ["Logo", "Wordmark"] } },
+  { category: "product", cover: IMG[30], images: [IMG[4]], color: "#b99456",
+    title: { zh: "asunn 包裝與商品視覺", en: "asunn Packaging & Product Visuals" }, client: { zh: "asunn", en: "asunn" },
+    desc: { zh: "薑黃萃取物複方膠囊的包裝與商品視覺。霧面半透明的金色夾鏈袋，以一道弧形色塊切分版面，並延伸到商品主視覺與完整商品頁。",
+            en: "Packaging and product visuals for a turmeric extract capsule. A matte, translucent gold pouch divided by one curved sweep, carried through to the key visual and the full product page." },
+    tags: { zh: ["包裝", "商品主視覺", "商品頁"], en: ["Packaging", "Key Visual", "Product Page"] } },
+  { category: "brand", cover: IMG[27], images: [IMG[31], IMG[28], IMG[29], IMG[25], IMG[26], IMG[27]], list: true, color: "#e6933a",
+    title: { zh: "東東芒狗 logo包裝設計", en: "Tong Tong Mango Dog Logo & Packaging Design" }, client: { zh: "東東芒狗", en: "Tong Tong Mango Dog" },
+    desc: { zh: "賣芒果的品牌標誌。以黑狗與芒果為主角，搭配手寫感的中文品牌名與粗體英文字標，橘色與奶油色的配色溫暖、好記。",
+            en: "A logo for a mango brand. A black dog in front of a mango, with a hand-lettered Chinese name and a bold Latin wordmark in a warm orange and cream palette." },
+    tags: { zh: ["Logo", "包裝", "插畫", "字體"], en: ["Logo", "Packaging", "Illustration", "Lettering"] } },
+  { category: "banner", cover: IMG[5], images: IMG.slice(5, 14), list: true, color: "#1a1a1a", fit: "contain",
+    title: { zh: "體育活動 Banner", en: "Sports Campaign Banners" }, client: { zh: "", en: "" },
+    desc: { zh: "足球、籃球、網球與冰球的活動主視覺與 Banner，包含橫式廣告與直式海報。",
+            en: "Key visuals and banners for football, basketball, tennis and ice hockey campaigns, in both landscape and portrait formats." },
+    tags: { zh: ["Banner", "主視覺", "海報"], en: ["Banner", "Key Visual", "Poster"] } },
+  { category: "banner", cover: IMG[15], images: IMG.slice(15, 25), list: true, color: "#1a1a1a", fit: "contain",
+    title: { zh: "遊戲活動 Banner", en: "Game Promotion Banners" }, client: { zh: "", en: "" },
+    desc: { zh: "遊戲與錦標賽活動的系列 Banner，涵蓋寬幅橫幅與方形尺寸。",
+            en: "A series of banners for game and tournament promotions, in wide and square formats." },
+    tags: { zh: ["Banner", "活動", "多尺寸"], en: ["Banner", "Promotion", "Multi-size"] } },
+  { category: "uiux", featured: 2, slug: "hrms", hideSecs: ["impact"], cropFirst: "1600 / 1200", ctitle: { zh: "HRMS — 企業內部人資系統（取代 SAP）", en: "HRMS — Internal HR System (Replacing SAP)" }, sub: { zh: "B2B 後台系統・企業內部系統・人事簽核流程", en: "B2B Back-office System · Enterprise Internal System · HR Approval Workflows" }, tagline: { zh: "把 159 種簽核情境與 6 種角色，整理成好用也好設定的人資系統。", en: "Turning 159 approval scenarios and 6 roles into an HR system that is easy to use and easy to configure." },
+    platform: { zh: "網頁（企業內部系統）", en: "Web (internal enterprise system)" }, scope: { zh: "需求釐清 · IA · Story 管理 · UI Flow · UI 設計 · 前端切版 · Test Case", en: "Requirements · IA · Story Management · UI Flow · UI Design · Front-end · Test Cases" }, role: { zh: "UI/UX 設計師（30 人專案團隊）", en: "UI/UX Designer (30-person project team)" },
+    case: { overview: { zh: "為一家 300 人規模的跨國軟體公司設計內部人資管理系統（HRMS），服務台灣與新加坡據點，取代原本使用的 SAP SuccessFactors 與 SAP 請款系統。（封面後的畫面為新系統實際畫面，已遮蔽個人資訊；角色、簽核與資訊架構圖為示意圖。）", en: "I designed an internal HR management system (HRMS) for a 300-person multinational software company, serving its Taiwan and Singapore offices and replacing SAP SuccessFactors and the SAP expense system. (The screens after the cover are from the new system with personal data masked; the role, approval and IA diagrams are illustrative.)" },
+            challenge: { zh: "原本的人資流程分散在多套系統：SAP 處理人事（請假、出勤、請款）、PDS 處理晉升考核、TTS 處理學習訓練，員工與主管要在不同系統之間切換。新系統要把這些整合在一起，難點在於使用者與情境都很多：6 種角色、159 種簽核情境，還要支援中英雙語，以及權限設定與稽核紀錄。", en: "HR processes used to be spread across several systems: SAP for people matters (leave, attendance, expenses), PDS for promotion and performance reviews, and TTS for learning and training, so employees and managers had to switch between them. The new system had to bring these together, and the difficulty was the sheer range of users and cases: 6 roles, 159 approval scenarios, bilingual support, plus permission settings and audit logs." },
+            goals: { zh: "1. 把原本分散在 SAP、PDS、TTS 的請假、出勤、請款、訓練、績效整合進同一個系統。\n2. 讓 6 種角色（員工、主管、HR、學習管理員、系統管理員、稽核員）都能在對應的畫面完成自己的工作。\n3. 讓 159 種簽核情境用起來簡單，系統管理員也容易設定。\n4. 支援中英雙語，讓台灣與新加坡同事都能使用。", en: "1. Bring leave, attendance, expenses, training and performance, previously spread across SAP, PDS and TTS, into one system.\n2. Let all 6 roles (employee, manager, HR, learning admin, system admin, auditor) do their work in a view built for them.\n3. Keep the 159 approval scenarios simple to use, and easy for system admins to configure.\n4. Support Chinese and English so colleagues in Taiwan and Singapore can both use it." },
+            exploration: { zh: "專案前期，我先參與需求釐清，把各模組的流程與每種角色要做的事整理出來，再畫成 IA 地圖，確認功能分類、層級與角色權限；接著把請假、出勤、請款、訓練、績效的簽核情境攤開，找出共通的審核流程。", en: "In the early phase I joined requirements gathering, mapped each module's flows and what each role needs to do, then drew the IA map to settle feature grouping, hierarchy and role permissions. I also laid out the approval scenarios across leave, attendance, expenses, training and performance to find the flows they have in common." },
+            decisions: { zh: "1. 以角色決定畫面：每種角色進來只看到與自己有關的功能，權限設定與稽核紀錄交給系統管理員與稽核員。\n2. 簽核共用同一套體驗：159 種情境收斂成一致的審核畫面與操作，使用者不用為每個模組重新學習。\n3. 簽核路徑可設定：讓系統管理員能自行調整流程，簽核好用也好設定。\n4. 中英雙語：介面文字與版面從一開始就預留不同語言的長度。", en: "1. Roles drive the screens: each role only sees what concerns them, while permission settings and audit logs sit with the system admin and the auditor.\n2. One shared approval experience: the 159 scenarios converge on a consistent review screen and set of actions, so users don't relearn each module.\n3. Configurable approval paths: system admins can adjust the flows themselves, so approvals are easy to use and easy to set up.\n4. Bilingual from the start: interface text and layouts leave room for the length of each language." },
+            build: { zh: "新系統包含學習中心、績效、休假、出勤、人員與組織、補助等模組，管理中心則放角色與權限、簽核流程、條件設定與操作紀錄。為一家 300 人規模的跨國軟體公司設計內部人資管理系統（HRMS）時，我在 30 人的專案團隊中負責：\n1. 跨角色的 Story 專案管理：在 Jira 管理各角色的 Story 與進度。\n2. UI Flow 繪製：實作前畫出各角色的操作流程（如到職與試用期），確保使用者體驗路線順暢。\n3. Test Case 撰寫：為各功能寫驗收用的測試案例，確保開發後的驗收品質。\n4. UI 設計與前端切版，完成後交付工程團隊。", en: "The new system covers Learning Center, Performance, Leave, Attendance, People & Organization and Subsidies, while the Admin Center holds roles and permissions, approval flows, conditions and the audit log. In designing this internal HR management system (HRMS) for a 300-person multinational software company, I was responsible, within a 30-person project team, for:\n1. Cross-role story management: managing each role's stories and progress in Jira.\n2. UI flows: before implementation, drawing each role's flow (such as onboarding and probation) to keep the user journey smooth.\n3. Test cases: writing the acceptance test cases for each feature to protect quality after development.\n4. UI design and front-end markup, handed over to the engineering team." } },
+    summary: { zh: "為一家300人規模的跨國軟體公司設計內部管理系統，管理人事、考核、學習等功能。", en: "Designing an internal management system for a 300-person multinational software company, covering HR, performance reviews, learning and more." }, cover: IMG[85], images: [IMG[85], IMG[87], IMG[88], IMG[89], IMG[90], "images/hrms-demo.mp4"], color: "#131316",
+    figs: { challenge: [{ src: IMG[86], cap: { zh: "原本的 SAP 與 TTS 畫面（已遮蔽公司 Logo 與個人資訊）", en: "The previous SAP and TTS screens (company logo and personal data masked)" } }], exploration: [{ src: IMG[84], cap: { zh: "HRMS 資訊架構（示意圖）", en: "HRMS information architecture (illustration)" } }], build: [{ src: IMG[91], cap: { zh: "實作前繪製的 UI Flow：互動式作業路線圖，點擊每個步驟可看到各角色實作所需的細節（以「到職與試用期」為例）。最後一張投影片有操作示範影片。", en: "UI flow drawn before implementation: an interactive roadmap where each step opens the details each role needs to build it (example: \"Onboarding & probation\"). A demo video is the last slide." } }], decisions: [{ src: IMG[82], cap: { zh: "六種角色（示意圖）", en: "The six roles (illustration)" } }, { src: IMG[83], cap: { zh: "共用的簽核體驗（示意圖）", en: "The shared approval experience (illustration)" } }] },
+    title: { zh: "HRMS 企業內部人資系統", en: "HRMS Internal HR System" }, client: { zh: "", en: "" },
+    desc: { zh: "為台灣與新加坡據點打造的內部人資系統，取代 SAP SuccessFactors 與 SAP 請款系統，涵蓋請假、出勤、請款、訓練、績效，共 159 種簽核情境與 6 種角色。", en: "An internal HR system for the Taiwan and Singapore offices that replaced SAP SuccessFactors and the SAP expense system, covering leave, attendance, expenses, training and performance, with 159 approval scenarios and 6 roles." },
+    tags: { zh: ["企業系統", "簽核流程", "角色權限", "資訊架構"], en: ["Enterprise", "Approval Flow", "Roles & Permissions", "IA"] } },
+  { category: "uiux", featured: 4, slug: "design-system", hideSecs: ["decisions", "build"], ctitle: { zh: "Design Guideline & System Governance", en: "Design Guideline & System Governance" }, sub: { zh: "設計規範・團隊領導・標準化", en: "Design Guidelines · Team Leadership · Standardization" }, tagline: { zh: "讓跨團隊用一致的方式設計與開發。", en: "A shared standard so teams design and build consistently." },
+    platform: { zh: "設計系統", en: "Design System" }, scope: { zh: "Icon · Badge · Header · Modal · Tour", en: "Icon · Badge · Header · Modal · Tour" },
+    case: { challenge: { zh: "當產品由多位設計師與工程師共同開發時，同一種元件常出現不同的樣子：Icon 風格不一致、Badge 與 Modal 的尺寸和行為各做各的。結果是畫面看起來不統一，設計與前端也常為了同樣的元件重複溝通、重複製作。", en: "When a product is built by several designers and engineers, the same component tends to appear in different forms: inconsistent icon styles, and Badges and Modals with their own sizes and behaviors. The screens feel inconsistent, and design and front-end repeatedly discuss and rebuild the same components." },
+            goals: { zh: "1. 建立一套共用的 Design Guideline，讓不同產品、不同人設計出來的畫面看起來是同一個家族。\n2. 把元件的使用原則與規格寫清楚，讓設計與開發有同一份依據，減少來回確認。\n3. 規範要容易被團隊採用與維護，能隨產品成長持續擴充。", en: "1. Build one shared Design Guideline so screens from different products and designers feel like one family.\n2. Document usage principles and specs for each component, giving design and development a single reference and cutting back-and-forth.\n3. Keep the guideline easy for the team to adopt and maintain, so it can grow with the product." },
+            impact: { zh: "規範建立後，設計師可以直接取用現成的元件與使用原則，不用每次重新設計、重新討論，提升了團隊的設計效率，也不再重複造輪子。同時，各頁面、各產品使用同一套元件與規格，讓整個平台的畫面與操作體驗更一致；設計與開發也有了共同的依據，溝通更順暢。", en: "Once the guideline was in place, designers could reuse ready-made components and usage principles instead of redesigning and re-discussing them each time. This improved the team's design efficiency and ended the habit of reinventing the wheel. Because every page and product now uses the same components and specs, the whole platform feels more consistent, and design and development share a common reference, so communication runs more smoothly." },
+            exploration: { zh: "制定前，我先研究業界已經成熟的設計系統，了解它們如何拆分元件、定義規格，以及如何寫使用原則。例如：\n・Material Design（Google）\n・Carbon Design System（IBM）\n・Polaris（Shopify）\n・Atlassian Design System\n・Ant Design（Ant Group）\n・Fluent（Microsoft）\n・Spectrum（Adobe）\n再依我們產品的實際需求，決定先從 Icon、Badge、Header、Modal、Tour 這幾類最常重複出現的元件開始整理。", en: "Before writing the guideline, I studied mature design systems from industry to see how they split components, define specs and write usage principles. For example:\n- Material Design (Google)\n- Carbon Design System (IBM)\n- Polaris (Shopify)\n- Atlassian Design System\n- Ant Design (Ant Group)\n- Fluent (Microsoft)\n- Spectrum (Adobe)\nThen, based on what our product actually needed, I started with the components that repeat most often: Icon, Badge, Header, Modal and Tour." },
+            overview: { zh: "為產品整理 Design System 規範：Icon 系統的使用原則，以及 Badge、Header、Modal、Tour 等元件規格。", en: "Design System guidelines for the product: principles for the icon system and specs for Badge, Header, Modal and Tour components." } },
+    summary: { zh: "說明如何建立設計規範、推動團隊採用，以及維持不同產品之間的設計一致性。", en: "How design guidelines were established, adopted by the team, and kept consistent across different products." }, cover: IMG[68], images: [IMG[67], IMG[54], IMG[56], IMG[58], IMG[61]], color: "#26262a",
+    title: { zh: "Design Guideline 制定", en: "Design Guideline Development" }, client: { zh: "", en: "" },
+    desc: { zh: "為產品整理的 Design System 規範：Icon 系統的使用原則，以及 Badge、Header、Modal、Tour 等元件規格，讓跨團隊能用一致的方式設計與開發。",
+            en: "Design System guidelines compiled for the product: principles for the icon system and specs for components such as Badge, Header, Modal and Tour, so teams can design and build consistently." },
+    tags: { zh: ["設計系統", "設計規範", "元件", "Icon"], en: ["Design System", "Guidelines", "Components", "Icon"] } },
+  { category: "uiux", featured: 5, slug: "workflow-automation", ctitle: { zh: "Workflow Automation — AI 與流程創新", en: "Workflow Automation — AI & Process Innovation" }, sub: { zh: "AI 與流程創新・自動化・團隊協作", en: "AI & Process Innovation · Automation · Team Collaboration" }, tagline: { zh: "用自動化與 AI 工具，讓團隊的交付與數據分析更順。", en: "Using automation and AI tools to smooth team hand-offs and data analysis." },
+    platform: { zh: "團隊工作流程", en: "Team Workflow" }, platformLabel: { zh: "類別", en: "Category" }, scope: { zh: "Jira Automation · Slack", en: "Jira Automation · Slack" }, scopeBySlide: [{ zh: "Jira Automation · Slack", en: "Jira Automation · Slack" }, { zh: "Clarity · Google Analytics · Claude", en: "Clarity · Google Analytics · Claude" }],
+    case: { challenge: { zh: "Banner 完成後，需要手動在 Slack 打字通知 PM 和設計團隊，還要回頭把 Jira 卡片掛 Done；每個案件約花 5 分鐘，也常有忘記掛 Done 的情況，導致任務進度不即時。", en: "After finishing a banner, I had to type a Slack message to the PM and design team and then go back to mark the Jira card Done. That took about 5 minutes per task, and the Done status was sometimes forgotten, so progress was not up to date." },
+            goals: { zh: "讓 Banner 完成後的通知自動化，省下手打訊息與回頭更新的時間，並讓 Jira 上的任務進度保持即時。", en: "Automate the hand-off notification after a banner is finished, save the time spent typing messages and updating Jira, and keep task progress current." },
+            decisions: { zh: "1. 觸發條件：Jira 卡片掛 Done 就自動通知，讓「更新狀態」和「通知」變成同一個動作。\n2. 通知對象：PM 與設計團隊。\n3. 公版訊息：「Hi {team name}，{檔案名稱}完成囉！檔案路徑在此 {path}」，檔案名稱自動抓取 Jira 卡片標題，並附上檔案路徑。", en: "1. Trigger: marking the Jira card Done sends the notification, so updating the status and notifying become one action.\n2. Audience: the PM and the design team.\n3. Template message: \"Hi {team name}, {file name} is done! The file path is {path}\". The file name is taken from the Jira card title, and the file path is included." },
+            impact: { zh: "每個 Banner 的通知時間從約 5 分鐘縮短到約 5 秒；以每週約 10 個案件估算，每週約節省 1 小時。同時改善了忘記掛 Done 的狀況，讓任務進度更即時。", en: "Notification time per banner dropped from about 5 minutes to about 5 seconds. At roughly 10 banners a week, that saves about 1 hour weekly. It also fixes forgotten Done statuses, so task progress is more up to date." },
+            overview: { zh: "主動改善團隊的工作流程，以兩個自動化方案減少手動溝通與整理數據的時間：① 用 Jira Automation 串接 Slack，Banner 完成後自動通知交付相關角色；② 將 Clarity 串接 Google Analytics，並用 Claude 把查到的數據整理成 Dashboard。（圖為示意圖）", en: "I took the initiative to improve how the team works, with two automations that cut manual follow-ups and data wrangling: (1) Jira Automation connected to Slack, so delivery roles are notified automatically when a banner is done; (2) Clarity connected to Google Analytics, with Claude turning the findings into a dashboard. (Diagrams are illustrative.)" },
+            build: { zh: "1. Banner 交付通知：在 Jira 設定 Automation 規則，當 Banner 類型的工作項目狀態轉為 Done，自動在 Slack 發送訊息通知相關角色。\n2. 數據 Dashboard：將 Microsoft Clarity 串接 Google Analytics，把行為與流量數據交給 Claude 分析，並整理成 Dashboard。", en: "1. Banner hand-off alerts: a Jira Automation rule sends a Slack message to the relevant roles whenever a Banner issue moves to Done.\n2. Data dashboard: Microsoft Clarity is linked to Google Analytics, and the behavior and traffic data is analysed by Claude and turned into a dashboard." } },
+    summary: { zh: "用 Jira Automation × Slack 自動通知交付，並以 Clarity、GA 與 Claude 打造數據 Dashboard。", en: "Automated delivery alerts with Jira Automation × Slack, and a data dashboard built from Clarity, GA and Claude." }, cover: IMG[77], images: [IMG[77], IMG[78]], color: "#131316",
+    title: { zh: "Workflow Automation", en: "Workflow Automation" }, client: { zh: "", en: "" },
+    desc: { zh: "改善團隊工作流程的兩個自動化方案：Banner 完成後自動通知交付角色，以及用 Claude 把 Clarity 與 GA 的數據做成 Dashboard。", en: "Two automations that improve the team's workflow: automatic hand-off notifications when a banner is done, and a Claude-built dashboard from Clarity and GA data." },
+    tags: { zh: ["自動化", "Jira", "Slack", "AI"], en: ["Automation", "Jira", "Slack", "AI"] } },
+  { category: "uiux", caseLayout: true, slug: "gaming-lobby", ctitle: { zh: "Gaming Lobby — Product Experience", en: "Gaming Lobby — Product Experience" }, sub: { zh: "產品規劃・資訊架構・使用者體驗", en: "Product Planning · Information Architecture · UX" }, tagline: { zh: "以使用者故事地圖，把遊戲探索與商業目標串在一起。", en: "Using story mapping to tie game discovery to business goals." },
+    platform: { zh: "桌機與手機", en: "Desktop & Mobile" }, scope: { zh: "UX 流程 · 介面設計", en: "UX Flow · Interface Design" },
+    case: { overview: { zh: "以「讓玩家留在遊戲大廳」為目標，設計桌機與手機版的遊戲大廳。", en: "Designing desktop and mobile game lobbies with one goal: keep players in the lobby." },
+            challenge: { zh: "遊戲大廳要同時滿足商業與玩家兩邊的需求：商業上要提升玩家留存，玩家則希望進到大廳就能找到沒玩過的新內容與新玩法。如何在有限的版面裡，把兩者都放進同一條使用路徑，是這個專案要解決的問題。", en: "The game lobby has to serve business and players at once: the business wants better player retention, while players want to find content and gameplay they have not tried yet. The challenge was fitting both into one user path within limited space." },
+            goals: { zh: "1. 商業目標：留存率（Retention Rate）從世界盃（WC）前的 72% 提升到 75%。\n2. 使用者目標：進到遊戲大廳時，可以找到沒體驗過的新內容或新玩法，期待獲得驚喜與中大獎的機會。", en: "1. Business goal: raise the Retention Rate from 72% before the World Cup (WC) to 75%.\n2. User goal: when entering the game lobby, find new content or gameplay I haven't tried yet, with the chance of a pleasant surprise or a big win." },
+            exploration: { zh: "與 PO、PM、PD 及設計團隊一起進行使用者故事地圖（User Story Mapping）工作坊：把玩家從搜尋平台、註冊登入、搜尋遊戲、玩遊戲、獲得獎勵到儲值的旅程攤開，替每個環節評分，再依優先順序切出 MVP 與後續階段。", en: "I took part in a User Story Mapping workshop with the PO, PM, PD and design team: we laid out the player journey (finding the platform, signing up and logging in, searching for games, playing, receiving rewards and depositing), scored each step, and sliced the work into an MVP and later phases by priority." },
+            decisions: { zh: "1. 優先順序：依工作坊的評分與優先順序切出 MVP 與後續階段，先做 MVP（例如熱門榜、領取獎勵通知），線上人數、自選 voucher、Fun mode 等放到第二階段。\n2. 以「找到新內容」為主軸：使用者目標是找到沒體驗過的新內容與新玩法，因此把遊戲探索與搜尋放在大廳的核心路徑上。\n3. 響應式搜尋頁：搜尋頁以同一套流程支援桌機與手機，確保不同裝置的操作體驗一致。", en: "1. Priorities: using the workshop's scoring and priorities, I helped slice the work into an MVP and later phases. The MVP comes first (for example the popular ranking and reward notifications), while online player counts, selectable vouchers and Fun mode move to phase two.\n2. Built around finding new content: since the user goal is to find content and gameplay they haven't tried, game discovery and search sit on the lobby's core path.\n3. Responsive Search page: the Search page uses one flow for both desktop and mobile, keeping the experience consistent across devices." },
+            build: { zh: "將工作坊的結論落實為桌機與手機版的遊戲大廳。我負責遊戲大廳中搜尋頁（響應式）的線框圖與使用者流程，接著完成 UI 設計與切版，並在開發交付後與工程師合作，一路到上線，上線後也持續追蹤成效。", en: "Workshop outcomes were turned into desktop and mobile game lobbies. I owned the wireframes and user flows for the responsive Search page, then completed the UI design and front-end markup, handed it off to development, worked with engineers through to release, and kept tracking the results after launch." },
+            impact: { zh: "搜尋頁上線後 3 日內，共有 196 位玩家使用、239 次遊戲被開啟。", en: "Within 3 days of release, 196 players used the Search page and 239 games were opened from it." } },
+    summary: { zh: "著重遊戲探索、內容分類與使用者操作路徑，以及如何平衡商業需求與使用者體驗。", en: "Focused on game discovery, content categorization and user paths, balancing business needs with user experience." }, cover: IMG[69], images: [IMG[34]], figs: { exploration: [{ src: IMG[33], cap: { zh: "使用者故事地圖工作坊", en: "User Story Mapping workshop" } }] }, list: true, color: "#26262a",
+    title: { zh: "遊戲大廳UI/UX設計", en: "Game Lobby UI/UX Design" }, client: { zh: "", en: "" },
+    desc: { zh: "以「讓玩家留在遊戲大廳」為目標，與 PO、PM、設計團隊進行使用者故事地圖工作坊，盤點使用者旅程與優先順序，再落實為桌機與手機版的遊戲大廳介面。",
+            en: "Aiming to keep players in the game lobby, we ran a user story mapping workshop with product owners, managers and designers to map the user journey and priorities, then turned it into desktop and mobile lobby interfaces." },
+    tags: { zh: ["UX 流程", "工作坊", "使用者故事地圖", "RWD"], en: ["UX Flow", "Workshop", "User Story Map", "Responsive"] } },
+  { category: "uiux", caseLayout: true, slug: "virtual-sports", cover: IMG[70], images: [IMG[41]], figs: { exploration: [{ src: IMG[40], cap: { zh: "虛擬體育頁架構圖（Page map）", en: "Virtual Sports page map" } }] }, list: true, color: "#26262a",
+    sub: { zh: "資訊架構・使用者流程・介面設計", en: "Information Architecture · User Flow · Interface Design" }, tagline: { zh: "從使用者故事地圖到最終 UI，獨立完成虛擬體育頁的設計。", en: "From user story mapping to the final UI, designed independently." },
+    platform: { zh: "網頁與 App（桌機與手機）", en: "Web & App (Desktop & Mobile)" }, scope: { zh: "UX 流程 · 資訊架構 · 介面設計", en: "UX Flow · Information Architecture · Interface Design" },
+    title: { zh: "虛擬體育頁UI/UX設計", en: "Virtual Sports Page UI/UX Design" }, client: { zh: "", en: "" },
+    role: { zh: "獨立負責", en: "Independent owner" },
+    case: { overview: { zh: "獨立負責虛擬體育頁的設計，涵蓋網頁與 App，包含影像區、運動類型選單、設定、投注單、我的注單，以及賽前、即時與冠軍盤的賠率顯示。", en: "I independently owned the design of the Virtual Sports page for web and app, covering the video area, sport type menu, settings, bet slip, my bets, and the odds display for pre-match, live and outright markets." },
+            challenge: { zh: "虛擬體育頁的區塊多、資訊密度高：使用者要一邊看影像、選運動類型、設定賠率格式，一邊看賠率並投注、查看自己的注單。這些區塊如何分工、彼此如何互動，需要從零釐清。", en: "The Virtual Sports page has many blocks and a high information density: users watch the video, pick a sport type, set the odds format, read odds and place bets, and check their own bets, all at once. How the blocks divide the work and interact had to be worked out from scratch." },
+            goals: { zh: "1. 讓使用者在同一個頁面完成「看影像、選賽事、投注、查注單」。\n2. 清楚呈現賽前、即時與冠軍盤的賠率，讓使用者快速找到想投注的市場。\n3. 桌機與手機（網頁與 App）維持一致的操作邏輯。", en: "1. Let users watch, pick a match, bet and check their bets on a single page.\n2. Present pre-match, live and outright odds clearly, so users can quickly find the market they want.\n3. Keep the interaction logic consistent across desktop and mobile (web and app)." },
+            exploration: { zh: "先以使用者故事地圖與使用者流程盤點使用者要完成的事，再畫出頁面架構圖（Page map），釐清影像區、運動類型選單、設定、投注單、我的注單與賠率顯示等區塊的關係，作為後續介面設計的基礎。", en: "I started with user story mapping and user flows to list what users need to do, then drew a page map to clarify how the video area, sport type menu, settings, bet slip, my bets and odds display relate to each other, as the basis for the interface design." },
+            decisions: { zh: "1. 區塊分工：把頁面拆成影像、運動類型選單、設定、投注單、我的注單與賠率顯示等獨立區塊，各自負責單一任務。\n2. 賠率顯示：依賽前（Early Market）、即時（Live）與冠軍盤（Outright）分開呈現，每場賽事以可展開的區塊，先顯示主要盤口，再展開更多盤口。\n3. 賠率格式設定：讓使用者在設定中切換賠率格式（如 MY、HK、ID、EURO）。", en: "1. Block responsibilities: the page is split into independent blocks (video, sport type menu, settings, bet slip, my bets, odds display), each with a single job.\n2. Odds display: pre-match (Early Market), live and outright markets are presented separately, and each match is an expandable section that shows the main market first and More Market on demand.\n3. Odds format setting: users can switch the odds format (such as MY, HK, ID, EURO) in settings." },
+            build: { zh: "設計桌機與手機版的虛擬體育頁（網頁與 App），包含賽前、即時與冠軍盤的賠率呈現。", en: "Designed the desktop and mobile Virtual Sports pages (web and app), including the pre-match, live and outright odds presentation." },
+            impact: { zh: "上線後一個月，使用者數維持穩定，整體還額外成長 2%。", en: "One month after launch, the user base held steady and grew by an additional 2% overall." } },
+    desc: { zh: "先以架構圖釐清影像區、運動類型選單、設定、投注單、我的注單與賠率顯示等區塊的關係，再設計桌機與手機版的虛擬體育頁，包含賽前、即時與冠軍盤的賠率呈現。",
+            en: "A page map first clarified how the video, sport menu, settings, bet slip, my bets and odds display relate, followed by desktop and mobile virtual sports pages covering pre-match, live and outright odds." },
+    tags: { zh: ["資訊架構", "賠率介面", "RWD"], en: ["Information Architecture", "Odds Interface", "Responsive"] } },
+  { category: "uiux", featured: 1, slug: "sports-bsi", ctitle: { zh: "Sports BSI — 體育首頁改版：SEO 與註冊轉換", en: "Sports BSI — Home Page Redesign for SEO & Sign-ups" }, sub: { zh: "網站設計・SEO・註冊轉換", en: "Web Design · SEO · Sign-up Conversion" }, tagline: { zh: "以強化 SEO、吸引使用者註冊為目標的體育首頁改版。", en: "A sports home page redesigned to strengthen SEO and attract more sign-ups." },
+    platform: { zh: "桌機與手機", en: "Desktop & Mobile" }, scope: { zh: "UI/UX · SEO · 響應式設計", en: "UI/UX · SEO · Responsive Design" },
+    case: { overview: { zh: "重新設計體育首頁，以串關高賠率紀錄、提前兌現（Cash Out）說明、賽事直播與品牌信任區塊組成首頁敘事，吸引使用者註冊。", en: "A redesigned sports home page that tells its story through parlay win records, a Cash Out explainer, live streaming and brand trust sections, attracting users to sign up." },
+            goals: { zh: "強化首頁的 SEO，並吸引使用者註冊，提升註冊率。", en: "Strengthen the home page's SEO and attract users to sign up, raising the registration rate." },
+            challenge: { zh: "舊版體育首頁的 SEO 表現較弱、註冊轉換偏低，資訊也不夠豐富，不足以吸引使用者註冊。", en: "The previous sports home page had weak SEO and a low sign-up conversion, and its content was not rich enough to attract users to register." },
+            exploration: { zh: "舊版把運動類型（Sport Type）分類放在 Banner 下方。我調查了競品與平台既有的網站架構，重新規劃分類的位置：符合業界趨勢、讓平台操作體驗一致，也讓使用者在捲動頁面時，隨時可以點選切換不同的運動類型。", en: "The previous design placed the sport-type categories below the banner. I surveyed competitors and the platform's existing site structure and re-planned the categories so they follow industry patterns, keep the platform experience consistent, and let users switch sport type at any point while scrolling." },
+            decisions: { zh: "1. 區塊順序：與 PM 從商業角度討論，哪些資訊最能吸引運動使用者，順序定為賽事卡片（Match card）→ 熱門聯賽（Popular league）→ 混合串關（Mix parlay）……\n2. HTML 結構：頁面的 HTML 與 h1、p1 等文字層級，和 SEO 專員一起討論後設計。\n3. Tab 切換：不同 Tab 各自對應獨立的 URL，符合 SEO 需求，提升搜尋表現。", en: "1. Block order: decided with the PM from a business view of what attracts sports users most — Match card → Popular league → Mix parlay …\n2. HTML structure: the markup and text hierarchy (h1, p1, etc.) was designed together with the SEO specialist.\n3. Tabs: each tab maps to its own URL, which fits SEO requirements and improves search visibility." },
+            impact: { zh: "專案進行到開發階段時，因客戶端有更緊急的需求而暫緩（pending），目前尚無成效數據。", en: "The project was put on hold (pending) during development because the client had more urgent needs, so there are no performance results yet." },
+            build: { zh: "同步設計桌機與手機版介面，並依裝置調整版面與資訊層級。", en: "Desktop and mobile interfaces designed together, with layout and information hierarchy adapted to each device." } },
+    summary: { zh: "以強化 SEO、吸引使用者註冊為目標，重新設計體育首頁的內容結構與版面，並提供桌機與手機版。", en: "Restructured the sports home page content and layout to strengthen SEO and attract sign-ups, for desktop and mobile." }, cover: IMG[71], images: [IMG[72], IMG[75], IMG[76]], list: true, color: "#26262a",
+    title: { zh: "體育首頁 BSI UI/UX設計", en: "Sports Home Page BSI UI/UX Design" }, client: { zh: "", en: "" },
+    desc: { zh: "重新設計體育首頁，以串關高賠率紀錄、提前兌現（Cash Out）說明、賽事直播與品牌信任區塊組成首頁敘事，以強化 SEO、吸引使用者註冊為目標，並提供桌機與手機版。",
+            en: "A redesigned sports home page that tells its story through parlay win records, a Cash Out explainer, live streaming and brand trust sections, built to strengthen SEO and attract sign-ups, delivered for desktop and mobile." },
+    tags: { zh: ["首頁設計", "SEO", "註冊轉換", "RWD"], en: ["Home Page", "SEO", "Sign-up Conversion", "Responsive"] } },
+  { category: "uiux", featured: 3, slug: "zuoluo-woodworks", cover: IMG[74], images: [IMG[74], "zuoluo/demo.mp4"], hideSecs: ["impact"], cropFirst: "1643 / 1357", figs: { exploration: [{ src: "images/zuoluo-ia.webp", cap: { zh: "資訊架構（IA）", en: "Information Architecture (IA)" } }, { src: "images/zuoluo-flow.webp", cap: { zh: "使用流程（UI Flow）", en: "UI Flow" } }] }, color: "#2a1d14", link: "zuoluo/index.html",
+    title: { zh: "坐落木作 網站設計與前端切版", en: "Zuoluo Woodworks Website Design & Front-End" }, client: { zh: "", en: "" },
+    ctitle: { zh: "坐落木作 — 網站設計與前端切版", en: "Zuoluo Woodworks — Web Design & Front-End" },
+    sub: { zh: "網站設計・前端切版・互動功能", en: "Web Design · Front-End · Interaction" },
+    summary: { zh: "實木桌椅品牌官網。從資訊架構、視覺到前端切版一手完成，並加入可拖曳尺寸即時估價的訂製工具。", en: "A brand website for a solid-wood furniture studio, designed and built end to end, with a custom-size tool that estimates the price as you drag." },
+    tagline: { zh: "從設計到程式，一手完成的實木桌椅品牌網站。", en: "A solid-wood furniture website, designed and coded end to end." },
+    platform: { zh: "桌機與手機（RWD）", en: "Desktop & Mobile (RWD)" }, scope: { zh: "網站設計 · 前端切版 · 互動功能", en: "Web Design · Front-End · Interaction" },
+    desc: { zh: "實木桌椅品牌官網，包含商品列表、訂製尺寸估價、製作流程、木種比較與預約看樣品表單。", en: "A solid-wood furniture website with product listings, a custom-size price estimator, a making-process timeline, wood comparison and a showroom booking form." },
+    case: { challenge: { zh: "實木桌椅是高單價、需要訂製的商品，客人在下單前通常有一堆疑問：尺寸合不合、要等多久、價格大概多少、不同木種差在哪、椅子坐起來舒不舒服。這些問題如果只靠來電或到店詢問，門檻高，也讓店家重複回答同樣的問題。", en: "Solid-wood furniture is a high-price, made-to-order purchase, and customers have many questions before they commit: will the size fit, how long will it take, roughly what will it cost, how do the woods differ, and is the chair comfortable. Answering all of that by phone or in the showroom is a high bar for customers and repetitive for the studio." },
+            goals: { zh: "1. 讓訪客在網站上就能大致回答「這張桌子適不適合我家」，降低下單前的不確定感。\n2. 把預約看樣品做成最順的下一步，引導客人到工作室實際看、坐。\n3. 讓網站呈現實木家具的質感與品牌的溫度，而不是一般的商品目錄。", en: "1. Let visitors answer \"will this table suit my home\" on the site itself, reducing uncertainty before they order.\n2. Make booking a showroom visit the smoothest next step, so people come to see and sit in the pieces.\n3. Convey the quality and warmth of solid wood and the brand, rather than feeling like a generic product catalog." },
+            exploration: { zh: "從客人實際的購買流程出發，整理出下單前會問的問題，再依問題決定頁面的順序：先用主視覺與三個入口建立品牌感與分流（餐桌、椅子、訂製），接著是商品列表、訂製尺寸工具、製作流程、木種比較，最後是預約看樣品。", en: "I started from the customer's actual buying journey and listed the questions people ask before ordering, then ordered the page around them: a hero and three entry points set the brand tone and split visitors (tables, chairs, custom), followed by the product lists, the custom-size tool, the making process, wood comparison, and finally the showroom booking." },
+            decisions: { zh: "1. 訂製尺寸工具：拖曳長、寬，即時看到可坐人數、完成週數與估價，並依「每人至少 60 公分寬」的規則畫出椅子數量，讓尺寸變得看得懂。\n2. 木種比較與價格：白橡木、北美胡桃、緬甸柚木並列比較硬度、顏色變化與價格差異，切換木種時估價同步更新。\n3. 製作流程時間軸：把約 8 週的製作拆成選木、開料、榫接、上油、送到家五個階段，讓客人知道等待期間發生什麼事。\n4. 轉換路徑：訂製工具旁直接放「用這個尺寸預約看樣品」，把估價自然接到預約表單。", en: "1. Custom-size tool: drag length and width to see seating, lead time and price update live, with the number of chairs drawn from a \"at least 60 cm per person\" rule, so sizes become easy to understand.\n2. Wood comparison and pricing: white oak, black walnut and Burmese teak are compared side by side on hardness, color change and price, and the estimate updates when the wood changes.\n3. Making-process timeline: the roughly 8-week build is split into five stages (choosing wood, cutting, joinery, oiling, delivery), so customers know what happens while they wait.\n4. Conversion path: a \"book a showroom visit with this size\" button sits right next to the tool, carrying the estimate straight into the booking form." },
+            overview: { zh: "自行設計並切版的實木桌椅品牌官網，內容包含商品列表、訂製尺寸、製作流程、木種比較與預約看樣品。", en: "A solid-wood furniture website designed and coded by me, covering product listings, custom sizes, the making process, wood comparison and showroom booking." },
+            build: { zh: "以原生 HTML / CSS / JavaScript 切版並完成互動：拖曳長寬即時計算可坐人數、完成週數與估價；木種切換調整價格；響應式版面與預約表單。", en: "Built in plain HTML / CSS / JavaScript with interactions: drag length and width to see seating, lead time and price update live; wood species change the price; responsive layout and a booking form." } },
+    tags: { zh: ["網站設計", "前端切版", "RWD", "互動"], en: ["Web Design", "Front-End", "Responsive", "Interaction"] } },
+  { category: "banner", cover: IMG[45], images: [IMG[45], IMG[46], IMG[47], IMG[48], IMG[49]], list: true, color: "#3b2a1c", fit: "contain",
+    title: { zh: "餐飲與電商 Banner", en: "Food & E-commerce Banners" }, client: { zh: "", en: "" },
+    desc: { zh: "餐飲與電商品牌的活動 Banner，涵蓋餐點主視覺、產品形象、節慶優惠與新品上市，依不同尺寸調整版面與字體風格。",
+            en: "Campaign banners for food and e-commerce brands: dish key visuals, product imagery, seasonal promotions and new launches, with layouts and type adapted to each format." },
+    tags: { zh: ["Banner", "餐飲", "電商", "活動主視覺"], en: ["Banner", "Food", "E-commerce", "Campaign"] } },
+  { category: "uiux", featured: 6, slug: "mom-baby-site", hideSecs: ["impact"], cover: IMG[79], images: [IMG[79], IMG[80], IMG[81]], color: "#3b2a2a", link: "mombaby/index.html",
+    title: { zh: "母嬰品牌 網站設計與前端切版", en: "Mother & Baby Brand Website Design & Front-End" }, client: { zh: "", en: "" },
+    ctitle: { zh: "母嬰品牌 — 網站設計與前端切版", en: "Mother & Baby Brand — Web Design & Front-End" },
+    sub: { zh: "網站設計・前端切版・互動功能", en: "Web Design · Front-End · Interaction" },
+    tagline: { zh: "依寶寶月齡選物，讓新手爸媽少一點焦慮。", en: "Shop by your baby's age, so new parents worry a little less." },
+    summary: { zh: "個人 Side Project：為虛構的母嬰品牌設計並實作電商官網，主打「依寶寶月齡選物」，從視覺、資訊架構到前端互動一手完成。", en: "A personal side project: an e-commerce site for a fictional mother & baby brand, built around shopping by baby's age, designed and coded end to end." },
+    role: { zh: "獨立完成（Side Project）", en: "Solo (side project)" }, platform: { zh: "網頁（桌機與手機）", en: "Web (Desktop & Mobile)" }, scope: { zh: "網站設計 · 前端切版 · 互動功能", en: "Web Design · Front-End · Interaction" },
+    case: { overview: { zh: "自主發想的 Side Project：為虛構的母嬰品牌設計並實作電商官網。品牌名稱以通稱呈現。網站以「依寶寶月齡選物」為核心，包含首頁、商品分類、月齡篩選、購物車與願望清單，並完成桌機與手機的響應式版面。", en: "A self-initiated side project: an e-commerce website for a fictional mother & baby brand, shown here under a generic name. It is built around shopping by baby's age and includes a home page, categories, an age filter, a cart and a wishlist, with responsive layouts for desktop and mobile." },
+            challenge: { zh: "新手爸媽面對琳瑯滿目的母嬰商品，常不知道「這個階段到底需要什麼」，容易買多、買錯，也因為睡眠不足而沒有力氣比較。傳統以商品類別為主的分類方式，對他們不夠直覺。", en: "New parents face a huge range of baby products and often do not know what they actually need at this stage, so they overbuy or buy the wrong thing, and with little sleep they have no energy to compare. Category-first navigation is not intuitive for them." },
+            goals: { zh: "1. 讓使用者用「寶寶月齡」就能快速找到現階段需要的商品。\n2. 以柔和、可信賴的視覺，傳達親膚、安心的品牌感。\n3. 單手也能順暢操作，手機版體驗與桌機一致。", en: "1. Let users find what they need right now by their baby's age.\n2. Use a soft, trustworthy visual style that says gentle and safe.\n3. Keep every flow usable one-handed, with a mobile experience consistent with desktop." },
+            exploration: { zh: "先整理新手爸媽從孕期到寶寶三歲的需求，將商品對應到五個階段（孕期、0–3 個月、3–6 個月、6–12 個月、1 歲以上），再參考台灣母嬰品牌官網（如手作紗布品牌）的目錄式版型，決定首頁的資訊順序：促銷 Banner、主題大圖、商品分類、熱門產品（月齡選物）、品牌故事、使用者評價、最新消息、訂閱。", en: "I mapped what parents need from pregnancy to age three into five stages (pregnancy, 0–3 months, 3–6 months, 6–12 months, 1 year and up), then looked at catalog-style layouts of Taiwanese baby brand sites to set the home page order: promo banners, feature tiles, categories, hot products (age-based shopping), brand story, reviews, news and newsletter." },
+            decisions: { zh: "1. 月齡優先：用月齡頁籤取代傳統分類作為主要的篩選方式，切換時只顯示該階段的商品。\n2. 清爽的視覺：以大量留白搭配鼠尾草綠，導覽與分類使用手繪風圖示與水彩暈染，帶來溫暖、不刺激的感受。\n3. 降低購買壓力：購物車抽屜顯示「再買多少即可免運」進度條，加入購物車與願望清單都有即時回饋。", en: "1. Age first: age tabs replace traditional categories as the main filter, showing only that stage's products.\n2. Clean look: generous white space with sage green accents, hand-drawn icons and watercolor washes in the navigation and categories, for a warm, calm feel.\n3. Lower purchase pressure: the cart drawer shows a free-shipping progress bar, and adding to the cart or wishlist gives instant feedback." },
+            build: { zh: "以原生 HTML / CSS / JavaScript 實作：月齡篩選與商品卡片動畫、加入購物車與數量調整、免運進度條、願望清單，並以 localStorage 保存狀態；主視覺與商品使用練習用的照片素材，其餘插圖為自行繪製的 SVG，並完成桌機、平板與手機的響應式版面。", en: "Built in plain HTML / CSS / JavaScript: age filtering with card animation, add to cart with quantity controls, a free-shipping progress bar and a wishlist, with state saved in localStorage. The key visuals and products use practice photo assets, the remaining illustrations are hand-drawn SVG, and layouts are responsive across desktop, tablet and mobile." },
+            impact: { zh: "完成一個可實際操作的母嬰電商網站原型，展現從資訊架構、視覺設計到前端互動的完整能力。（Side Project，無實際營運數據）", en: "A working prototype of a baby e-commerce site that shows end-to-end ability from information architecture and visual design to front-end interaction. (Side project, no live business metrics.)" } },
+    list: false,
+    tags: { zh: ["網站設計", "前端切版", "RWD", "互動"], en: ["Web Design", "Front-End", "Responsive", "Interaction"] } },
+];
+
+const root = document.documentElement, grid = document.getElementById("grid"), filters = document.querySelector(".filters"), modal = document.getElementById("modal");
+document.getElementById("year").textContent = new Date().getFullYear();
+let lang = root.lang === "en" ? "en" : "zh", current = "all", openIndex = null, slide = 0;
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const tr = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v[lang] ?? v.zh : v);
+const t = (key) => TEXT[lang][key];
+const catLabel = (key) => CATEGORIES.find((c) => c.key === key)?.[lang] ?? key;
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+function media(work, src, thumb) {
+  const title = tr(work.title);
+  if (src && /\.mp4$/i.test(src)) {
+    if (thumb) return `<div class="ph" style="background:${esc(work.color || "#888")}">▶</div>`;
+    return `<video src="${esc(src)}" poster="${esc(src.replace(/demo\.mp4$/, "demo-poster.webp"))}" controls autoplay muted loop playsinline preload="auto" style="display:block;width:100%;height:auto;background:#111"></video>`;
+  }
+  if (src) {
+    const fit = thumb && work.fit === "contain" ? ` style="object-fit:contain;background:${esc(work.color || "#fff")}"` : (!thumb && work.modalBg ? ` style="background:${esc(work.modalBg)};padding:8%"` : "");
+    const file = thumb ? src.replace("images/", "images/t-") : src;
+    return `<img src="${esc(file)}" alt="${esc(title)}" loading="lazy" decoding="async"${fit} />`;
+  }
+  return `<div class="ph" style="background:${esc(work.color || "#888")}">${esc(title.slice(0, 1))}</div>`;
+}
+let DL = null;
+try { if (window.claude && window.claude.use) window.claude.use("downloads").then((d) => { DL = d; }).catch(() => {}); } catch (e) {}
+function setResume() {
+  const box = document.getElementById("resume-hero"); if (!box) return;
+  const r = RESUMES[lang] || RESUMES.en;
+  box.innerHTML = `<a class="btn ghost" href="${r.url}" target="_blank" rel="noopener">${esc(r.label)}</a>`;
+  box.querySelector("a").addEventListener("click", async (e) => {
+    // 在 Claude 檢視器內，一般下載連結會被擋；downloads 功能可用時改用它存檔，否則照一般連結開新分頁
+    if (!DL) return;
+    e.preventDefault();
+    try {
+      const buf = await (await fetch(r.url)).arrayBuffer();
+      await DL.save({ filename: r.name, data: buf });
+    } catch (err) { if (!err || err.code !== "declined") window.open(r.url, "_blank"); }
+  });
+}
+function applyLang() {
+  root.lang = lang === "en" ? "en" : "zh-Hant";
+  document.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = t(el.dataset.i18n)));
+  document.querySelectorAll("[data-i18n-html]").forEach((el) => (el.innerHTML = t(el.dataset.i18nHtml)));
+  document.querySelectorAll("[data-i18n-label]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nLabel)));
+  document.getElementById("lang-toggle").textContent = t("lang.switch");
+  setResume();
+  document.getElementById("skills").innerHTML = t("about.skills").map((s) => `<li>${esc(s)}</li>`).join("");
+  document.title = lang === "en" ? "Ruby Chang — Freelance Designer" : "Ruby Chang — 接案設計師";
+  renderFilters(); render(false); renderCases(); if (typeof renderFreelance === "function") renderFreelance();
+  if (modal.open && openIndex !== null) fillModal(openIndex);
+}
+document.getElementById("lang-toggle").addEventListener("click", () => { lang = lang === "en" ? "zh" : "en"; save("lang", lang); applyLang(); });
+document.getElementById("theme-toggle").addEventListener("click", () => { const n = root.dataset.theme === "dark" ? "light" : "dark"; root.dataset.theme = n; save("theme", n); });
+function renderFilters() {
+  filters.setAttribute("aria-label", lang === "en" ? "Categories" : "作品分類");
+  filters.innerHTML = CATEGORIES.filter((c) => c.key === "all" || WORKS.some((w) => !w.featured && w.category === c.key))
+    .map((c) => `<button role="tab" aria-selected="${c.key === current}" data-cat="${c.key}">${esc(c[lang])}</button>`).join("");
+}
+filters.addEventListener("click", (e) => {
+  const btn = e.target.closest("button");
+  if (!btn || btn.dataset.cat === current) return;
+  current = btn.dataset.cat;
+  filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", b === btn));
+  render();
+});
+function render(animate = true) {
+  const items = WORKS.map((w, i) => ({ w, i })).filter(({ w }) => !w.featured && (current === "all" || w.category === current));
+  grid.innerHTML = items.length ? items.map(({ w, i }, n) => `
+    <article class="card${animate ? " in" : ""}" tabindex="0" data-i="${i}" style="animation-delay:${n * 60}ms">
+      <div class="thumb">${media(w, w.cover, true)}</div>
+      <div class="card-info"><h3>${esc(tr(w.title))}</h3><span class="cat">${esc(catLabel(w.category))}</span></div>
+    </article>`).join("") : `<p class="empty">${esc(t("work.empty"))}</p>`;
+}
+const casesGrid = document.getElementById("cases-grid");
+function renderCases() {
+  casesGrid.innerHTML = WORKS.map((w, i) => ({ w, i })).filter(({ w }) => w.featured).sort((a, b) => a.w.featured - b.w.featured).map(({ w, i }, n) => `
+    <article class="case-row card" tabindex="0" data-i="${i}">
+      <div class="thumb">${media(w, w.cover, true)}</div>
+      <div><h3><span class="n">${String(n + 1).padStart(2, "0")}.</span>${esc(tr(w.ctitle) || tr(w.title))}</h3>
+      <p class="scope">${esc(tr(w.sub) || "")}</p><p class="sum">${esc(tr(w.summary) || "")}</p></div>
+    </article>`).join("");
+}
+casesGrid.addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) openModal(c.dataset.i); });
+casesGrid.addEventListener("keydown", (e) => { const c = e.target.closest(".card"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openModal(c.dataset.i); } });
+function tabGroup(w, g, gi) {
+  const btns = g.tabs.map((t, k) => `<button type="button" class="tabbtn" role="tab" aria-selected="${k === 0}" data-gi="${gi}" data-k="${k}">${esc(t.label)}</button>`).join("");
+  return `<div class="tabgrp"><div class="tabbar"><span class="tabtitle">${esc(tr(g.title) || "")}</span><div class="tablist" role="tablist">${btns}</div></div><div class="tabpanel">${media(w, g.tabs[0].src)}</div></div>`;
+}
+modal.addEventListener("click", (e) => {
+  const b = e.target.closest(".tabbtn"); if (!b) return;
+  const grp = b.closest(".tabgrp"), g = WORKS[openIndex].images[Number(b.dataset.gi)];
+  grp.querySelectorAll(".tabbtn").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+  grp.querySelector(".tabpanel").innerHTML = media(WORKS[openIndex], g.tabs[Number(b.dataset.k)].src);
+  const top = grp.offsetTop; if (modal.scrollTop > top) modal.scrollTop = top;
+});
+const isCase = (w) => !!(w.featured || w.caseLayout);
+function fillModal(i) {
+  const w = WORKS[i], imgs = w.images && w.images.length ? w.images : [w.cover];
+  const n = imgs.length; if (slide >= n) slide = 0;
+  const carousel = !w.list || isCase(w);
+  const nav = n > 1 && carousel ? `<div class="m-nav"><span class="m-count">${slide + 1} / ${n}</span><button class="m-arrow prev" data-dir="-1" aria-label="${lang === "en" ? "Previous" : "上一張"}">‹</button><button class="m-arrow next" data-dir="1" aria-label="${lang === "en" ? "Next" : "下一張"}">›</button></div>` : "";
+  const mm = document.getElementById("m-media"); mm.classList.remove("expanded", "tall"); mm.classList.toggle("crop", !!(w.cropFirst && slide === 0)); if (w.cropFirst) mm.style.setProperty("--crop", w.cropFirst);
+  const foot = isCase(w) ? `<div class="m-foot"><button type="button" class="m-more">${lang === "en" ? "Expand ↓" : "展開更多 ↓"}</button></div>` : "";
+  mm.innerHTML = !carousel ? imgs.map((s, gi) => (typeof s === "string" ? media(w, s) : tabGroup(w, s, gi))).join("") : nav + media(w, imgs[slide]) + foot;
+  placeNav();
+  modal.classList.toggle("case-modal", !!isCase(w));
+  document.getElementById("m-meta").textContent = isCase(w) ? (tr(w.sub) || "").replace(/\s*[·・]\s*/g, " / ") : [tr(w.client), w.year, catLabel(w.category)].filter(Boolean).join(" · ");
+  document.getElementById("m-title").textContent = tr(w.title);
+  const link = w.link ? ` <a class="m-link" href="${esc(w.link)}" target="_blank" rel="noopener">${lang === "en" ? "Visit site ↗" : "前往網站 ↗"}</a>` : "";
+  document.getElementById("m-desc").innerHTML = esc((isCase(w) && tr(w.tagline)) || tr(w.desc) || "") + link;
+  document.getElementById("m-tags").innerHTML = (tr(w.tags) || []).map((tag) => `<li>${esc(tag)}</li>`).join("");
+  const L = lang === "en" ? { role: "My Role", platform: "Platform", scope: "Scope of Work", year: "Year", tools: "Tools", problem: "Challenge", process: "Approach", result: "Outcome" } : { role: "角色", platform: "平台", scope: "負責範圍", year: "時間", tools: "工具", problem: "挑戰", process: "做法", result: "成果" };
+  const SECS = [
+    ["overview", { en: "Project Overview", zh: "專案概述" }, { en: "Background, product positioning and scope of responsibility.", zh: "專案背景、產品定位、負責範圍" }],
+    ["challenge", { en: "The Challenge", zh: "挑戰" }, { en: "What problem came up, and why a redesign was needed.", zh: "遇到什麼問題？為什麼需要重新設計？" }],
+    ["goals", { en: "Design Goals", zh: "設計目標" }, { en: "User needs, business goals and design goals.", zh: "使用者需求、商業目標與設計目標" }],
+    ["exploration", { en: "Design Exploration", zh: "設計探索" }, { en: "Wireframes, information architecture and option comparison.", zh: "Wireframe、資訊架構、方案比較" }],
+    ["decisions", { en: "Key Design Decisions", zh: "關鍵設計決策" }, { en: "Important decisions and trade-offs, and why it was designed this way.", zh: "重要設計決策與取捨，為什麼這樣設計？" }],
+    ["build", { en: "Design & Development", zh: "設計與開發" }, { en: "UI results, responsive design and front-end implementation.", zh: "UI 成果、響應式設計、前端實作" }],
+    ["impact", { en: "Impact & Results", zh: "成果與影響" }, { en: "Real outcomes, team benefits and feedback.", zh: "實際成果、團隊效益、使用者回饋" }],
+  ];
+  const facts = (isCase(w) ? [["role", tr(w.role)], ["platform", tr(w.platform)], ["scope", tr((w.scopeBySlide && w.scopeBySlide[slide]) || w.scope)]] : [["role", tr(w.role)], ["year", w.year], ["tools", Array.isArray(w.tools) ? w.tools.join(" · ") : ""]]).filter(([, v]) => v);
+  document.getElementById("m-facts").innerHTML = facts.map(([k, v]) => `<div><dt>${(k === "platform" && w.platformLabel && tr(w.platformLabel)) || L[k]}</dt><dd>${esc(v)}</dd></div>`).join("");
+  const cs = w.case || {};
+  document.getElementById("m-case").innerHTML = isCase(w)
+    ? SECS.filter(([k]) => !(w.hideSecs || []).includes(k) && (tr(cs[k]) || SHOW_EMPTY_SECTIONS)).map(([k, ti, g], n) => `<div><h4><span class="n">${String(n + 1).padStart(2, "0")}</span>${esc(ti[lang])}</h4><p${tr(cs[k]) ? "" : ' class="empty-g"'}>${esc(tr(cs[k]) || g[lang])}</p>${((w.figs || {})[k] || []).map((f) => `<figure class="fig"><img src="${esc(f.src)}" alt="${esc(tr(f.cap))}" loading="lazy" /><figcaption>${esc(tr(f.cap))}</figcaption></figure>`).join("")}</div>`).join("")
+    : ["problem", "process", "result"].filter((k) => tr(cs[k])).map((k) => `<div><h4>${L[k]}</h4><p>${esc(tr(cs[k]))}</p></div>`).join("");
+}
+function setHash(h) { try { history.replaceState(null, "", h || location.pathname + location.search); } catch (e) {} }
+function openModal(i) { openIndex = Number(i); slide = 0; fillModal(openIndex); modal.showModal(); modal.scrollTop = 0; const w = WORKS[openIndex]; if (w.slug) setHash("#/work/" + w.slug); }
+modal.addEventListener("close", () => setHash(""));
+grid.addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) openModal(c.dataset.i); });
+grid.addEventListener("keydown", (e) => { const c = e.target.closest(".card"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openModal(c.dataset.i); } });
+function placeNav() {
+  const m = document.getElementById("m-media"), nv = m.querySelector(".m-nav"), im = m.querySelector("img,video,.ph");
+  if (!im) return;
+  const set = () => { if (nv) nv.style.setProperty("--y", Math.max(8, Math.min(im.clientHeight || 400, (modal.classList.contains("case-modal") && !m.classList.contains("expanded") ? m.clientHeight : modal.clientHeight) || 600) / 2 - 22) + "px"); m.classList.toggle("tall", modal.classList.contains("case-modal") && !m.classList.contains("expanded") ? m.scrollHeight > m.clientHeight + 8 : m.classList.contains("expanded")); };
+  set(); im.addEventListener("load", set, { once: true });
+}
+function go(d) {
+  const w = WORKS[openIndex], n = (w.images && w.images.length ? w.images : [w.cover]).length;
+  if (n < 2 || (w.list && !isCase(w))) return;
+  slide = (slide + d + n) % n; fillModal(openIndex); modal.scrollTop = 0;
+}
+modal.addEventListener("click", (e) => { const b = e.target.closest(".m-arrow"); if (b) go(Number(b.dataset.dir)); });
+function toggleExpand() {
+  const m = document.getElementById("m-media"), on = !m.classList.contains("expanded");
+  m.classList.toggle("expanded", on); m.classList.add("tall"); if (!on) m.scrollTop = 0;
+  const btn = m.querySelector(".m-more"); if (btn) btn.textContent = on ? (lang === "en" ? "Collapse ↑" : "收合 ↑") : (lang === "en" ? "Expand ↓" : "展開更多 ↓");
+  placeNav();
+}
+document.getElementById("m-media").addEventListener("click", (e) => { if (e.target.closest(".m-arrow")) return; if (e.target.closest(".m-more")) { if (modal.classList.contains("case-modal")) toggleExpand(); return; } if (e.target.tagName === "IMG") openLightbox(e.target.getAttribute("src") || e.target.src); });
+const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img"), lbStage = document.getElementById("lb-stage");
+let lbList = [], lbI = 0;
+function lbShow() {
+  lbImg.src = lbList[lbI]; lbStage.scrollTop = 0;
+  const one = lbList.length < 2; document.getElementById("lb-p").hidden = one; document.getElementById("lb-n").hidden = one;
+  document.getElementById("lb-c").textContent = one ? "" : (lbI + 1) + " / " + lbList.length;
+  const fit = () => lbStage.classList.toggle("fit", lbImg.naturalHeight / lbImg.naturalWidth < 1.1);
+  fit(); lbImg.onload = fit;
+}
+function lbStep(d) { if (lbList.length < 2) return; lbI = (lbI + d + lbList.length) % lbList.length; lbShow(); }
+function openLightbox(src, list) {
+  const w = WORKS[openIndex]; lbList = (list || (w.images && w.images.length ? w.images : [w.cover])).filter((u) => typeof u === "string" && u && !/\.mp4$/i.test(u));
+  const k = lbList.findIndex((u) => src.endsWith(u)); if (k < 0) { lbList = [src]; lbI = 0; } else lbI = k; lbShow(); lb.showModal();
+}
+document.getElementById("m-case").addEventListener("click", (e) => { const im = e.target.closest(".fig img"); if (!im) return; const all = [...im.closest("div").querySelectorAll(".fig img")].map((x) => x.getAttribute("src")); openLightbox(im.getAttribute("src"), all); });
+document.getElementById("lb-x").addEventListener("click", () => lb.close());
+document.getElementById("lb-p").addEventListener("click", () => lbStep(-1));
+document.getElementById("lb-n").addEventListener("click", () => lbStep(1));
+lb.addEventListener("click", (e) => { const r = lb.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) lb.close(); });
+lb.addEventListener("close", () => { lbImg.removeAttribute("src"); });
+document.addEventListener("keydown", (e) => { if (!lb.open) return; if (e.key === "ArrowLeft") lbStep(-1); if (e.key === "ArrowRight") lbStep(1); }, true);
+
+document.addEventListener("keydown", (e) => { if (!modal.open || lb.open) return; if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
+let tx = null;
+modal.addEventListener("touchstart", (e) => { tx = e.touches[0].clientX; }, { passive: true });
+modal.addEventListener("touchend", (e) => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; tx = null; if (Math.abs(dx) > 60) go(dx < 0 ? 1 : -1); });
+const siteHeader = document.querySelector(".site-header");
+const setHH = () => { if (siteHeader) document.documentElement.style.setProperty("--hh", siteHeader.offsetHeight + "px"); };
+setHH(); window.addEventListener("load", setHH);
+window.addEventListener("resize", () => { setHH(); if (modal.open) placeNav(); });
+modal.querySelector(".close").addEventListener("click", () => modal.close());
+modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
+
+// ===== 接案：服務、諮詢表單、流程、FAQ =====
+const ICONS = {
+  video: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="5" width="22" height="38" rx="4"/><path d="M21 18v12l10-6z" fill="var(--accent)" stroke="var(--accent)"/><path d="M17 37h14"/></svg>',
+  post: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="26" height="32" rx="3"/><rect x="11" y="13" width="16" height="11" rx="2" fill="var(--accent)" stroke="none"/><path d="M11 30h16M11 35h10"/><path d="M36 13h4a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2h-4"/></svg>',
+  brand: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="16"/><path d="M17 31l7-15 7 15M19.6 26h8.8"/><circle cx="37" cy="11" r="4" fill="var(--accent)" stroke="none"/></svg>',
+  pack: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M8 16l16-8 16 8v17l-16 8-16-8z"/><path d="M8 16l16 8 16-8M24 24v17"/><path d="M16 12l16 8v6" stroke="var(--accent)"/></svg>',
+  kv: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="5" y="10" width="38" height="26" rx="3"/><path d="M5 31l11-10 9 8 6-5 12 9"/><circle cx="33" cy="18" r="3.5" fill="var(--accent)" stroke="none"/><path d="M16 41h16" stroke-linecap="round"/></svg>',
+  web: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M5 16h38"/><path d="M19 23l-5 5 5 5M29 23l5 5-5 5" stroke="var(--accent)"/></svg>',
+  ui: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="5" width="22" height="38" rx="4"/><path d="M21 38h6"/><rect x="17" y="11" width="14" height="9" rx="2" fill="var(--accent)" stroke="none"/><path d="M17 25h14M17 30h9"/></svg>',
+  other: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M8 12a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H22l-9 8v-8h-1a4 4 0 0 1-4-4z"/><g fill="var(--accent)" stroke="none"><circle cx="17" cy="20" r="2.4"/><circle cx="24" cy="20" r="2.4"/><circle cx="31" cy="20" r="2.4"/></g></svg>'
+};
+const SERVICES = [
+  { key: "video", zh: ["社群剪片", "Reels、Shorts、限時動態短影音剪輯，含字幕、封面與片頭片尾", "短影音、Reels"], en: ["Social video editing", "Reels, Shorts and Stories edits, with subtitles, covers and intros", "Short video, Reels"] },
+  { key: "post", zh: ["圖文編輯", "社群圖文、輪播貼文、懶人包排版，文案一起整理", "貼文、輪播圖"], en: ["Post & carousel design", "Social graphics, carousel posts and explainer layouts, with copy tidied up", "Posts, carousels"] },
+  { key: "brand", zh: ["品牌識別與 Logo", "Logo、字標、品牌色彩與使用規範", "品牌形象、Logo"], en: ["Brand identity & logo", "Logo, wordmark, brand colors and usage guidelines", "Brand, logo"] },
+  { key: "pack", zh: ["包裝與商品視覺", "包裝設計、商品主圖、長版商品頁", "包裝、商品頁"], en: ["Packaging & product visuals", "Packaging, product key visuals, long product pages", "Packaging, product page"] },
+  { key: "kv", zh: ["活動主視覺與 Banner", "活動 KV、廣告橫幅，依需求延伸多種尺寸", "活動、廣告"], en: ["Key visuals & banners", "Campaign KVs and ad banners, adapted to every size you need", "Campaign, ads"] },
+  { key: "web", zh: ["網站設計與前端切版", "品牌官網、一頁式網站、RWD，設計到上線", "官網、一頁式網站"], en: ["Web design & front-end", "Brand sites, one-page sites, responsive, from design to launch", "Website, landing page"] },
+  { key: "ui", zh: ["UI/UX 產品設計", "App、後台系統、使用流程與設計系統", "App、系統介面"], en: ["UI/UX product design", "Apps, back-office systems, user flows and design systems", "App, system UI"] },
+  { key: "other", zh: ["其他需求", "還不確定要做什麼？歡迎一起討論", "其他想法，歡迎討論"], en: ["Something else", "Not sure what you need yet? Let's talk it through", "Other ideas welcome"] },
+];
+const PERKS = [
+  { ic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>', zh: ["24 小時內回覆", "收到訊息後，先回覆初步建議。"], en: ["Reply within 24 hours", "You'll get first thoughts soon after I hear from you."] },
+  { ic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h6M7 12h10"/></svg>', zh: ["先看過往作品", "參考類似案例的版型與風格，確認喜歡的方向。"], en: ["See past work first", "Look at similar projects to agree on a direction you like."] },
+  { ic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>', zh: ["確認需求再報價", "範圍、時程與交付內容，先說清楚。"], en: ["Quote after we agree", "Scope, timeline and deliverables are clear up front."] },
+];
+const STEPS = [
+  { zh: ["填寫需求", "選擇服務，分享你的想法與聯絡方式。"], en: ["Share your needs", "Pick services and tell me your idea and how to reach you."] },
+  { zh: ["需求討論", "透過訊息或線上會議，釐清目標、內容與功能。"], en: ["Talk it through", "By message or video call, we pin down goals, content and features."] },
+  { zh: ["方向與報價", "參考作品討論方向，確認範圍、時程與報價。"], en: ["Direction & quote", "We agree on a direction, then scope, timeline and price."] },
+  { zh: ["設計與交付", "依約定時程分階段確認，完成後交付檔案或上線。"], en: ["Design & delivery", "Reviewed in stages on schedule, then delivered as files or launched."] },
+];
+const FAQS = [
+  { zh: ["還沒有完整的想法，也可以詢問嗎？", "可以。只要說說想解決的問題或大概的方向就好，我會幫你一起整理需求，再建議適合的做法。"], en: ["I don't have a full plan yet. Can I still ask?", "Yes. Just tell me the problem you want to solve or the rough direction, and I'll help shape the requirements and suggest an approach."] },
+  { zh: ["合作前可以先看畫面嗎？", "可以先看我過去的作品與類似案例，確認喜歡的版型與風格，方向對了再開始製作。"], en: ["Can I see visuals before we start?", "You can look through my past work and similar projects first, so we agree on layout and style before any production begins."] },
+  { zh: ["費用怎麼估算？", "依項目內容、頁數或尺寸、功能複雜度與時程估算。確認需求後，會提供列出範圍與交付內容的報價。"], en: ["How is the price worked out?", "It depends on what's included, the number of pages or sizes, how complex the features are, and the timeline. Once the scope is clear, you get a quote listing what's covered."] },
+  { zh: ["多久可以完成？", "視範圍而定。確認需求後會一起排出時程，並分階段確認進度，不會做到最後才給你看。"], en: ["How long will it take?", "It depends on the scope. Once we agree on it, we set a schedule together and review in stages, so nothing waits until the end."] },
+  { zh: ["可以修改幾次？", "修改次數會在報價時寫清楚。每個階段確認後再進到下一步，能減少大幅重來。"], en: ["How many revisions are included?", "The number of revision rounds is written into the quote. Each stage is signed off before the next, which keeps big rework to a minimum."] },
+  { zh: ["上線後有維護服務嗎？", "網站上線後如果需要更新內容或小幅調整，可以另外討論維護方式與費用。"], en: ["Do you offer maintenance after launch?", "If you need content updates or small changes after launch, we can agree on a maintenance arrangement and fee separately."] },
+];
+const picked = new Set();
+const L2 = (o) => o[lang] || o.zh;
+function renderFreelance() {
+  document.getElementById("svc-grid").innerHTML = SERVICES.map((s) => { const v = L2(s); return `<article class="svc"><div class="ic">${ICONS[s.key]}</div><h3>${esc(v[0])}</h3><p>${esc(v[1])}</p><button type="button" class="ask" data-svc="${s.key}">${esc(t("svc.ask"))}</button></article>`; }).join("");
+  document.getElementById("pick").innerHTML = SERVICES.map((s) => { const v = L2(s); return `<label><input type="checkbox" name="svc" value="${s.key}"${picked.has(s.key) ? " checked" : ""}><span class="ck" aria-hidden="true">✓</span><span class="ic">${ICONS[s.key]}</span><b>${esc(v[0])}</b><small>${esc(v[2])}</small></label>`; }).join("");
+  document.getElementById("perks").innerHTML = PERKS.map((p) => { const v = L2(p); return `<li><span class="pi">${p.ic}</span><span><b>${esc(v[0])}</b><span>${esc(v[1])}</span></span></li>`; }).join("");
+  document.getElementById("steps").innerHTML = STEPS.map((p, i) => { const v = L2(p); return `<li><span class="sn">${String(i + 1).padStart(2, "0")}</span><b>${esc(v[0])}</b><span>${esc(v[1])}</span></li>`; }).join("");
+  const open = [...document.querySelectorAll("#faq-list details")].map((d) => d.open);
+  document.getElementById("faq-list").innerHTML = FAQS.map((p, i) => { const v = L2(p); return `<details${open[i] ? " open" : ""}><summary><span class="fn">${String(i + 1).padStart(2, "0")}</span><span>${esc(v[0])}</span><span class="pl" aria-hidden="true">+</span></summary><p>${esc(v[1])}</p></details>`; }).join("");
+  document.querySelectorAll("[data-i18n-ph]").forEach((el) => el.setAttribute("placeholder", t(el.dataset.i18nPh)));
+  if (!document.getElementById("review").hidden) buildReview();
+}
+const form = document.getElementById("inq"), review = document.getElementById("review");
+document.getElementById("pick").addEventListener("change", (e) => {
+  if (e.target.name !== "svc") return;
+  e.target.checked ? picked.add(e.target.value) : picked.delete(e.target.value);
+  if (picked.size) document.getElementById("pick-err").classList.remove("on");
+});
+document.getElementById("svc-grid").addEventListener("click", (e) => {
+  const b = e.target.closest(".ask"); if (!b) return;
+  picked.add(b.dataset.svc); renderFreelance();
+  document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+});
+form.addEventListener("input", (e) => { const f = e.target.closest(".f"); if (f) f.classList.remove("err"); });
+const val = (id) => document.getElementById(id).value.trim();
+function inquiryText() {
+  const svc = SERVICES.filter((s) => picked.has(s.key)).map((s) => L2(s)[0]).join("、");
+  const rows = [[t("rv.services"), svc], [t("f.need"), val("f-need")], [t("f.budget"), val("f-budget")], [t("f.time"), val("f-time")], [t("f.ref"), val("f-ref")], [t("f.name"), val("f-name")], [t("f.co"), val("f-co")], [t("f.mail"), val("f-mail")], [t("f.tel"), val("f-tel")], [t("f.line"), val("f-line")]];
+  return rows.filter(([, v]) => v);
+}
+function buildReview() {
+  const rows = inquiryText();
+  document.getElementById("rv-list").innerHTML = rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+  const body = rows.map(([k, v]) => `【${k}】\n${v}`).join("\n\n");
+  const subj = `${t("rv.subject")}｜${val("f-name")}${val("f-co") ? " / " + val("f-co") : ""}`;
+  document.getElementById("rv-send").href = `mailto:a08r60@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+  review.dataset.body = body;
+}
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  let first = null;
+  if (!picked.size) { document.getElementById("pick-err").classList.add("on"); first = document.getElementById("pick"); }
+  form.querySelectorAll("[required]").forEach((el) => {
+    const bad = !el.value.trim() || (el.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
+    el.closest(".f").classList.toggle("err", bad); if (bad && !first) first = el;
+  });
+  if (first) { (first.closest(".card-box") || first).scrollIntoView({ behavior: "smooth", block: "center" }); if (first.focus) first.focus({ preventScroll: true }); return; }
+  buildReview(); review.hidden = false; form.hidden = true;
+  review.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+document.getElementById("rv-edit").addEventListener("click", () => { review.hidden = true; form.hidden = false; form.scrollIntoView({ behavior: "smooth" }); });
+function toast(msg) { const el = document.getElementById("toast"); el.textContent = msg; el.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("on"), 2600); }
+document.getElementById("rv-copy").addEventListener("click", async () => {
+  const text = "To: a08r60@gmail.com\n\n" + (review.dataset.body || "");
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch (_) {} ta.remove(); }
+  toast(t("rv.copied"));
+});
+applyLang(); render();
+{ const m = /^#\/work\/([\w-]+)/.exec(location.hash || ""); if (m) { const i = WORKS.findIndex((w) => w.slug === m[1]); if (i >= 0) openModal(i); } }
+</script>
+</body>
+</html>
